@@ -1,0 +1,26 @@
+{
+  "researched_on": "2026-11-22",
+  "placeId": 13,
+  "coordinates": [
+    -118.2455,
+    34.05
+  ],
+  "precision": "editorial-area-estimate",
+  "canonicalAddress": "1187 Hunterwasser",
+  "basis": "User selected a clearly labeled downtown estimate. The city setting and fictional address are established; the downtown neighborhood and display point are editorial choices, not film canon.",
+  "retainedProductionCoordinates": [
+    -118.247440094215,
+    34.051673028471
+  ],
+  "retainedFilmingAddress": "253 South Broadway",
+  "evidence": [
+    {
+      "url": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/Blade-Runner-(1).pdf",
+      "reference": "PDF page 3: Holden reads the address and Leon identifies it as the hotel where he lives."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CkFlGuDH194",
+      "reference": "Released-film scene excerpt: Deckard plays the interview recording while searching Leon’s hotel room; corroborates the address spoken in the film."
+    }
+  ]
+}

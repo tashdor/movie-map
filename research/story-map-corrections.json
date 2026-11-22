@@ -330,6 +330,34 @@
           ]
         ]
       }
+    },
+    {
+      "id": 13,
+      "coordinates": [
+        -118.2455,
+        34.05
+      ],
+      "precision": "editorial-area-estimate",
+      "placement": {
+        "kind": "inferred",
+        "address": "1187 Hunterwasser · downtown editorial estimate",
+        "precision": "editorial-area-estimate",
+        "reason": "The screenplay and film dialogue identify the fictional address 1187 Hunterwasser. No real street or neighborhood is established. This downtown point is an editorial estimate requested for the atlas, not a geocoded address or verified hotel parcel. The Pan Am Building at 253 South Broadway remains production provenance only.",
+        "sourceIds": [
+          "yukon_screenplay_address",
+          "blade_production"
+        ],
+        "viewport": [
+          [
+            -118.2515,
+            34.045
+          ],
+          [
+            -118.2395,
+            34.055
+          ]
+        ]
+      }
     }
   ],
   "sources": [
@@ -422,6 +450,12 @@
       "title": "10050 Cielo Drive — historical home address, coordinates and demolition history",
       "url": "https://en.wikipedia.org/wiki/10050_Cielo_Drive",
       "source_type": "historical site reference; approximate position"
+    },
+    {
+      "id": "yukon_screenplay_address",
+      "title": "Blade Runner screenplay: Leon’s hotel address, PDF page 3",
+      "url": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/Blade-Runner-(1).pdf",
+      "source_type": "primary screenplay; fictional address, not real-world geocoding"
     }
   ],
   "audit": {

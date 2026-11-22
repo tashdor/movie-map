@@ -1384,8 +1384,11 @@
       "category": "hangout",
       "address": "253 South Broadway",
       "area": "Downtown Los Angeles",
-      "coordinates": null,
-      "precision": "street-interpolated",
+      "coordinates": [
+        -118.2455,
+        34.05
+      ],
+      "precision": "editorial-area-estimate",
       "people": [
         "Leon Kowalski",
         "Rick Deckard"
@@ -1431,12 +1434,23 @@
         34.051673028471
       ],
       "placement": {
-        "kind": "unknown",
-        "address": "Los Angeles · exact address unknown",
-        "precision": "unlocated",
-        "reason": "The Pan Am Building is an interior filming anchor; it is not evidence that the story hotel occupies 253 South Broadway. The claimed fictional address needs direct film-frame transcription before publication.",
+        "kind": "inferred",
+        "address": "1187 Hunterwasser · downtown editorial estimate",
+        "precision": "editorial-area-estimate",
+        "reason": "The screenplay and film dialogue identify the fictional address 1187 Hunterwasser. No real street or neighborhood is established. This downtown point is an editorial estimate requested for the atlas, not a geocoded address or verified hotel parcel. The Pan Am Building at 253 South Broadway remains production provenance only.",
         "sourceIds": [
+          "yukon_screenplay_address",
           "blade_production"
+        ],
+        "viewport": [
+          [
+            -118.2515,
+            34.045
+          ],
+          [
+            -118.2395,
+            34.055
+          ]
         ]
       },
       "media": {
@@ -57806,6 +57820,12 @@
       "title": "10050 Cielo Drive — historical home address, coordinates and demolition history",
       "url": "https://en.wikipedia.org/wiki/10050_Cielo_Drive",
       "source_type": "historical site reference; approximate position"
+    },
+    {
+      "id": "yukon_screenplay_address",
+      "title": "Blade Runner screenplay: Leon’s hotel address, PDF page 3",
+      "url": "https://www.sellingyourscreenplay.com/wp-content/uploads/screenplay/scripts/Blade-Runner-(1).pdf",
+      "source_type": "primary screenplay; fictional address, not real-world geocoding"
     },
     {
       "id": "death_count_nope_1",

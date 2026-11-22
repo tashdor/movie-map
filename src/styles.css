@@ -77,3 +77,20 @@
 .atlas-marker.hover-open{z-index:450!important}
 .hover-open>.marker-tooltip{display:none}
 .map-shell:has(.site-open) .atlas-marker>.marker-tooltip{display:none}
+
+.range-selection{top:-5px;height:32px;margin:0;padding:0;border:0;background:transparent;transform:translateX(-50%);touch-action:none;user-select:none;cursor:grab;z-index:1}
+.range-selection:before{content:'';position:absolute;left:0;right:0;top:14px;height:3px;background:var(--red)}
+.range-selection:after{content:'';position:absolute;left:calc(50% - 4px);top:10px;width:8px;height:11px;border-left:1px solid var(--red);border-right:1px solid var(--red);background:var(--paper)}
+.range-selection.dragging{cursor:grabbing}
+.range-selection:disabled{cursor:default}
+.range-selection:disabled:after{display:none}
+.range-track input{z-index:2}
+
+.range-track input:first-of-type{top:-13px}.range-track input:last-of-type{top:13px}
+.range-selection:after{top:11px;height:9px}
+.show-on-map{display:flex;align-items:center;gap:6px;width:fit-content;margin:0 0 13px;padding:6px 9px;border:1px solid var(--red);color:var(--red);font-family:var(--condensed);font-size:16px;line-height:1.2}
+.show-on-map:hover{background:#eae3d4}
+.map-location-status{display:block;margin-bottom:13px;color:var(--muted);font-size:12px}
+
+.show-on-map{min-height:36px}
+@media(max-width:760px){.show-on-map{min-height:44px;font-size:18px}}
