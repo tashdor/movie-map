@@ -14,7 +14,7 @@ import {selectedTypes} from './location-layers.mjs';
 import MapLayers,{type MovieLayerControls} from './MapLayers';
 import {countyCamera} from './camera.mjs';
 import {markerSites} from './marker-sites.mjs';
-import {hoverPopover} from './hover-popover.mjs';
+import {hoverPopover,markerPressAction} from './hover-popover.mjs';
 import {storySettingLabel,journeyStopGroups} from './logic.mjs';
 import {accessibleText} from './spoilers.mjs';
 import {appendRedactedText,RedactedText} from './RedactedText';
@@ -23,10 +23,11 @@ maplibregl.setWorkerUrl(workerUrl);
 const ZERO_PADDING={top:0,bottom:0,left:0,right:0};
 const CITY={center:[-118.325,34.055] as [number,number],zoom:10.55};
 type Props=MovieLayerControls&{neighborhoods:boolean;landmarks:boolean;prices:boolean;danger:boolean;dangerData:DangerData|null;onOverlay:(layer:ReferenceLayer|'prices'|'danger',enabled:boolean)=>void;basemap:'map'|'satellite';onBasemap:(view:'map'|'satellite')=>void;places:Place[];selected:Place|null;journey:Journey|null;journeys:Journey[];routeMode:boolean;film:string;resetView:number;trackView:boolean;coverage:[number,number][];onSelect:(id:number)=>void;onRoute:(id:number)=>void;onStop:(id:number,route:number)=>void;onFilm:(title:string)=>void;onView:(ids:number[])=>void;onLocationError:(text:string)=>void};
-type MarkerRecord={marker:maplibregl.Marker;element:HTMLDivElement;place:Place;signature:string;label?:HTMLDivElement;members:Place[];badge?:HTMLButtonElement;chooser?:HTMLDivElement;chooserPinned?:boolean;hover?:ReturnType<typeof hoverPopover>};
+type MarkerRecord={marker:maplibregl.Marker;element:HTMLDivElement;place:Place;signature:string;label?:HTMLDivElement;members:Place[];badge?:HTMLButtonElement;chooser?:HTMLDivElement;chooserPinned?:boolean;tapPreview?:boolean;hover?:ReturnType<typeof hoverPopover>};
 function closeSite(record:MarkerRecord){if(!record.chooser)return;record.chooser.remove();record.chooser=undefined;record.chooserPinned=false;record.element.classList.remove('site-open');record.badge?.setAttribute('aria-expanded','false');if(record.label)record.label.hidden=false;}
 function dismissHover(record:MarkerRecord){
-  record.hover?.cancel();
+  record.hover?.reset();
+  record.tapPreview=false;
   if(!record.chooserPinned)closeSite(record);
   if(!record.element.classList.contains('selected')){record.label?.remove();record.label=undefined;}
   record.element.classList.remove('hover-open');
@@ -196,7 +197,19 @@ function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,n
         record.element.classList.remove(record.place.category);record.element.classList.add(p.category);
         record.element.classList.toggle('estimated',p.placement?.kind==='inferred');
         record.element.style.setProperty('--film-color',filmColor(p.appearances[0].title));
-        const current=record,icon=document.createElement('button');icon.type='button';icon.className='marker-icon';icon.setAttribute('aria-label',`Open ${accessibleText(p.name)}`);icon.innerHTML=locationSvg(p.category);icon.addEventListener('click',e=>{e.stopPropagation();if(current.members.length>1)showSite(current);else latest.current.onSelect(p.id);});
+        const current=record,icon=document.createElement('button');icon.type='button';icon.className='marker-icon';icon.setAttribute('aria-label',`Open ${accessibleText(p.name)}`);icon.innerHTML=locationSvg(p.category);
+        let pointerType='';
+        icon.addEventListener('pointerdown',event=>{pointerType=event.pointerType;});
+        icon.addEventListener('pointercancel',()=>{pointerType='';});
+        icon.addEventListener('keydown',()=>{pointerType='';});
+        icon.addEventListener('click',event=>{
+          event.stopPropagation();
+          const action=markerPressAction({pointerType:(event as PointerEvent).pointerType||pointerType,detail:event.detail,mobile:window.matchMedia('(max-width: 760px)').matches,previewOpen:!!current.tapPreview,shared:current.members.length>1});
+          pointerType='';
+          if(action==='choices')showSite(current);
+          else if(action==='preview'){current.tapPreview=true;current.hover?.pin();}
+          else latest.current.onSelect(p.id);
+        });
         record.element.replaceChildren(icon,tooltip(p.name,titles,p.storySetting));record.label=undefined;record.signature=signature;
       }
       const position=record.marker.getLngLat();if(position.lng!==p.coordinates[0]||position.lat!==p.coordinates[1])record.marker.setLngLat(p.coordinates);

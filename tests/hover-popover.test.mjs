@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {hoverPopover} from '../src/hover-popover.mjs';
+import {hoverPopover,markerPressAction} from '../src/hover-popover.mjs';
 import {sideTipPlacement} from '../src/side-tip.mjs';
 function clock(){
   let now=0,next=0;const pending=new Map();
@@ -38,4 +38,22 @@ test('the setting hint sits outside the Layers menu and remains inside desktop a
   }
   const tall=sideTipPlacement({top:600},{left:20,right:240,top:250,bottom:700},{width:390,height:800},110);
   assert.ok(tall.top+110<250,'When below is full, the hint fits above without covering controls');
+});
+
+test('a mobile or touch press previews first and opens details only on the next press',()=>{
+  for(const press of [{pointerType:'touch',detail:1},{pointerType:'touch',detail:0},{pointerType:'pen',detail:1},{pointerType:'mouse',detail:1,mobile:true},{detail:1,mobile:true}]){
+    assert.equal(markerPressAction(press),'preview');
+    assert.equal(markerPressAction({...press,previewOpen:true}),'select');
+    assert.equal(markerPressAction({...press,shared:true}),'choices');
+  }
+  assert.equal(markerPressAction({pointerType:'mouse',detail:1}),'select','Desktop mouse clicks retain direct selection');
+  assert.equal(markerPressAction({detail:0,mobile:true}),'select','Keyboard and assistive activation retain direct selection');
+});
+
+test('a tapped preview survives pointer departure until the preview is reset',()=>{
+  const timers=clock();let visible=false;
+  const hover=hoverPopover(()=>{visible=true;},()=>{visible=false;},timers);
+  hover.pin();hover.leave();timers.advance(1000);assert.equal(visible,true);
+  hover.reset();hover.leave();timers.advance(160);assert.equal(visible,false);
+  hover.destroy();hover.pin();assert.equal(visible,false,'Disposed markers cannot reopen a pinned card');
 });
