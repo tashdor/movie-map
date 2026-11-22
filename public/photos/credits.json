@@ -938,6 +938,64 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "verification": "Visually checked: Formosa script sign, red exterior, striped awnings and adjoining Pacific Electric railcar at Santa Monica and Formosa.",
       "date": "2023-07-19"
+    },
+    "byTitle": {
+      "L.A. Confidential": {
+        "id": 29,
+        "screen": {
+          "sourceUrl": "https://www.itsfilmedthere.com/2010/02/la-confidential.html",
+          "credit": "L.A. Confidential film frame; ItsFilmedThere",
+          "alt": "Formosa Cafe as Bud White arrives.",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiYjRVi8pZKy707R-xGSThQK0gcu7uF8hlLqDo0KUGcvLNG4NmQ0TGv1jElRRqU6zdfR1otOSUp7V1FrLSg__13Ajzk8FaW1FEN-G0kpjRRClBuruYunmKQXm1qiGMe3KWdDNvwRE0m7GK/s1600/Formosa.JPG",
+          "src": "photos/a-029-screen.jpg",
+          "width": 840,
+          "height": 348,
+          "title": "L.A. Confidential"
+        },
+        "place": {
+          "src": "photos/29-recent-formosa-2023.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formosa_Cafe,_West_Hollywood_July_2023.jpg",
+          "credit": "Benoît Prieur / Wikimedia Commons",
+          "alt": "Formosa Café exterior and adjoining railway car in July 2023.",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Formosa_Cafe%2C_West_Hollywood_July_2023.jpg",
+          "width": 4030,
+          "height": 2497,
+          "captureDate": "2023-07-19",
+          "dateStatus": "Commons description and original EXIF both give 2023-07-19 11:26:04.",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "verification": "Visually checked: Formosa script sign, red exterior, striped awnings and adjoining Pacific Electric railcar at Santa Monica and Formosa.",
+          "date": "2023-07-19"
+        }
+      },
+      "Bosch": {
+        "screen": {
+          "alt": "Formosa Cafe in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1100,
+          "height": 761,
+          "src": "photos/bosch-more-862-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/10647115/BOSCH_305_26000.1.lg.jpg?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/29-recent-formosa-2023.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formosa_Cafe,_West_Hollywood_July_2023.jpg",
+          "credit": "Benoît Prieur / Wikimedia Commons",
+          "alt": "Formosa Café exterior and adjoining railway car in July 2023.",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Formosa_Cafe%2C_West_Hollywood_July_2023.jpg",
+          "width": 4030,
+          "height": 2497,
+          "captureDate": "2023-07-19",
+          "dateStatus": "Commons description and original EXIF both give 2023-07-19 11:26:04.",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "verification": "Visually checked: Formosa script sign, red exterior, striped awnings and adjoining Pacific Electric railcar at Santa Monica and Formosa.",
+          "date": "2023-07-19"
+        }
+      }
     }
   },
   "30": {
@@ -7867,6 +7925,44 @@
       "caption": "Site · source photo",
       "width": 1200,
       "height": 900
+    },
+    "byTitle": {
+      "La La Land": {
+        "screen": {
+          "imageUrl": "https://screenmusings.org/movie/blu-ray/La-La-Land/images/La-La-Land-343.jpg",
+          "sourceUrl": "https://screenmusings.org/movie/blu-ray/La-La-Land/pages/La-La-Land-343.htm",
+          "credit": "La La Land film frame; Screenmusings",
+          "alt": "La La Land scene",
+          "src": "photos/n480-screen.jpg",
+          "title": "La La Land",
+          "width": 1600,
+          "height": 623
+        },
+        "place": {
+          "imageUrl": "https://filmoblivion.com/wp-content/uploads/2017/12/lalaland32.jpg",
+          "sourceUrl": "https://filmoblivion.com/2017/12/03/la-la-land-2016/",
+          "credit": "Film Oblivion",
+          "alt": "Real filming site",
+          "note": "Source photograph; capture date is not supplied.",
+          "src": "photos/n480-place.jpg",
+          "caption": "Site · source photo",
+          "width": 1200,
+          "height": 900
+        }
+      },
+      "Bosch": {
+        "place": {
+          "imageUrl": "https://filmoblivion.com/wp-content/uploads/2017/12/lalaland32.jpg",
+          "sourceUrl": "https://filmoblivion.com/2017/12/03/la-la-land-2016/",
+          "credit": "Film Oblivion",
+          "alt": "Real filming site",
+          "note": "Source photograph; capture date is not supplied.",
+          "src": "photos/n480-place.jpg",
+          "caption": "Site · source photo",
+          "width": 1200,
+          "height": 900
+        }
+      }
     }
   },
   "481": {
@@ -10601,5 +10697,401 @@
       "spoiler": false
     },
     "note": "Exact crossing unverified; no site photograph is attributed to this event."
+  },
+  "840": {
+    "place": {
+      "alt": "Aerial site view of Amoeba Music · Sunset",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.329698016262%2C34.097379635300996%2C-118.32839801626201%2C34.098279635301&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-840-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.329698016262%2C34.097379635300996%2C-118.32839801626201%2C34.098279635301&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "841": {
+    "screen": {
+      "alt": "The Biltmore · Gallery Bar in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1099,
+      "height": 720,
+      "src": "photos/bosch-more-841-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177838/Screen_Shot_2019_04_19_at_10.25.11_AM.png?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "alt": "The Biltmore · Gallery Bar",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 480,
+      "height": 320,
+      "src": "photos/bosch-more-841-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/images/2019-01/6511738933.jpg.webp?itok=4IlagjkY&width=480&fit=bound&quality=72&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "842": {
+    "place": {
+      "alt": "Howard Elias’s office",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-842-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/bradbury-building/w_1920-crm-la-bradbury-building-59ad71995056a36_59ad7657-5056-a36f-23282cbbfba0eac2.jpg.webp?itok=VnqN0g8k&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "843": {
+    "place": {
+      "alt": "Catalina Jazz Club",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-843-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/catalina-jazz-club/w_1920-crm-la-catalina-jazz-club-fdd9b9495056a36_fdd9ba41-5056-a36f-23c2f5ce7fb99e39.jpg.webp?itok=zt1jJcGc&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    },
+    "screen": {
+      "width": 568,
+      "height": 320,
+      "sourceUrl": "https://www.youtube.com/watch?v=7oCKJM27vfk&t=12s",
+      "credit": "Bosch season 2 production footage / Bosch TV",
+      "alt": "Grace Kelly performs on the Catalina Jazz Club stage during production of Bosch season 2.",
+      "note": "Production footage published by Bosch TV, 13 August 2015; not a finished-episode frame.",
+      "src": "photos/bosch-more-843-screen.jpg",
+      "title": "Bosch",
+      "spoiler": false
+    }
+  },
+  "844": {
+    "screen": {
+      "alt": "Cole’s French Dip in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1100,
+      "height": 649,
+      "src": "photos/bosch-more-844-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/10647087/BOSCH_304_23027.jpg?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "src": "photos/bosch-more-844-place.jpg",
+      "sourceUrl": "https://la.eater.com/restaurant-openings/308442/coles-french-dip-reopening-downtown-los-angeles",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/2026/11/10.28.26-ColesPR-75.jpg?quality=90&strip=all&crop=0%2C46.852729063747%2C100%2C34.921056937173&w=1200",
+      "credit": "Cole’s / Eater LA",
+      "alt": "Cole’s exterior photographed for its November 2026 reopening.",
+      "width": 1200,
+      "height": 611,
+      "dateStatus": "Image capture date not supplied; publication date stated in caption."
+    }
+  },
+  "845": {
+    "screen": {
+      "alt": "Café Demitasse · Little Tokyo in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1100,
+      "height": 761,
+      "src": "photos/bosch-more-845-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/10647077/BOSCH_304_23559.lg.jpg?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "alt": "Aerial site view of Café Demitasse · Little Tokyo",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.24235858517399%2C34.049316251841%2C-118.241058585174%2C34.050216251841&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-845-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.24235858517399%2C34.049316251841%2C-118.241058585174%2C34.050216251841&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "846": {
+    "screen": {
+      "alt": "Jar in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1098,
+      "height": 700,
+      "src": "photos/bosch-more-846-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177827/Screen_Shot_2019_04_19_at_10.20.43_AM.png?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "src": "photos/bosch-more-846-place.jpg",
+      "sourceUrl": "https://laist.com/news/food/restaurant-owners-breathing-easier-as-al-fresco-dining-moves-closer-to-becoming-permanent",
+      "imageUrl": "https://scpr.brightspotcdn.com/dims4/default/90410c2/2147483647/strip/true/crop/2700x1418+0+293/resize/1200x630!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F4b%2F0d%2F53ef48ba43b38d39bf1a350b2ae9%2F0q6a6039.jpg",
+      "credit": "Ann Fishbein / Courtesy of Jar via LAist",
+      "alt": "Jar’s Beverly Boulevard exterior and outdoor seating, published May 2023.",
+      "width": 1200,
+      "height": 630,
+      "dateStatus": "Image capture date not supplied; publication date stated in caption."
+    }
+  },
+  "847": {
+    "screen": {
+      "alt": "Swingers Diner in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1099,
+      "height": 704,
+      "src": "photos/bosch-more-847-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177876/Screen_Shot_2019_04_19_at_10.38.53_AM.png?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "alt": "Swingers Diner",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-847-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/swingers-diner/w_1920-crm-la-swingers-diner_49762e91-5056-a36f-2395334bb71bb017-49762c8f5056a36_4976420e-5056-a36f-23f24d88179bada6.png.webp?itok=rmKGi1ag&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "848": {
+    "screen": {
+      "alt": "Cactus Taqueria #1 in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1100,
+      "height": 753,
+      "src": "photos/bosch-more-848-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177976/Cactus.jpg?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "alt": "Aerial site view of Cactus Taqueria #1",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.326900639896%2C34.087917262896%2C-118.32560063989601%2C34.088817262896&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-848-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.326900639896%2C34.087917262896%2C-118.32560063989601%2C34.088817262896&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "849": {
+    "screen": {
+      "alt": "The Smog Cutter in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1099,
+      "height": 669,
+      "src": "photos/bosch-more-849-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177859/Screen_Shot_2019_04_19_at_10.34.58_AM.png?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "alt": "Aerial site view of The Smog Cutter",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.28736940522599%2C34.086837170853%2C-118.286069405226%2C34.087737170853&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-849-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.28736940522599%2C34.086837170853%2C-118.286069405226%2C34.087737170853&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "850": {
+    "screen": {
+      "alt": "Original Tommy’s · Beverly & Rampart in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1099,
+      "height": 646,
+      "src": "photos/bosch-more-850-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177929/Screen_Shot_2019_04_19_at_11.02.22_AM.png?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "alt": "Aerial site view of Original Tommy’s · Beverly & Rampart",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.27689093660899%2C34.069155252738%2C-118.275590936609%2C34.070055252738&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-850-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.27689093660899%2C34.069155252738%2C-118.275590936609%2C34.070055252738&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "851": {
+    "screen": {
+      "alt": "Shake Shack · West Hollywood in Bosch",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Bosch frame / Amazon Studios via Eater LA",
+      "width": 1100,
+      "height": 773,
+      "src": "photos/bosch-more-851-screen.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16178022/ShakeShack1.jpg?w=1100",
+      "title": "Bosch",
+      "spoiler": false
+    },
+    "place": {
+      "alt": "Aerial site view of Shake Shack · West Hollywood",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37796998338199%2C34.088134982831%2C-118.376669983382%2C34.089034982831&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-851-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37796998338199%2C34.088134982831%2C-118.376669983382%2C34.089034982831&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "852": {
+    "place": {
+      "alt": "Aerial site view of NORMS · La Cienega",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37701704480999%2C34.079489007796%2C-118.37571704481%2C34.080389007796&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-852-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37701704480999%2C34.079489007796%2C-118.37571704481%2C34.080389007796&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "853": {
+    "place": {
+      "alt": "The Nickel Diner dining room",
+      "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "credit": "Nickel Diner official photograph via Eater LA",
+      "width": 1100,
+      "height": 733,
+      "src": "photos/bosch-more-853-place.jpg",
+      "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16018124/Nickel2_679.jpg?w=1100",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "854": {
+    "place": {
+      "alt": "Aerial site view of The Record Parlour",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.33055196455699%2C34.099217283753%2C-118.329251964557%2C34.100117283753&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-854-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.33055196455699%2C34.099217283753%2C-118.329251964557%2C34.100117283753&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "855": {
+    "place": {
+      "alt": "Lost Property Bar",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-855-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/lost-property-bar/w_1920-crm-la-lost-property-bar-fcf5c42b5056a36_fcf5c542-5056-a36f-23bdf238942ffb72.jpg.webp?itok=95SRNC71&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "856": {
+    "place": {
+      "alt": "The Three Clubs",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-856-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/the-three-clubs/w_1920-crm-la-the-three-clubs-9b28ec8f5056a36_9b28ee62-5056-a36f-23dfefa09f42dec1.jpg.webp?itok=XFS-zx92&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "857": {
+    "place": {
+      "alt": "Ace Hotel & United Artists Theatre",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-857-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/the-united-theater-on-broadway/w_1920-crm-la-img_9553-la-tour-_a9745e12-595c-4fed-bd0d9a20543aa5b7_0b4e8f97-3a5e-48ff-89a038e11466c278.jpg.webp?itok=B0I0XcA8&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "858": {
+    "place": {
+      "alt": "The courtyard residence at 800 South Plymouth Boulevard",
+      "sourceUrl": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+      "credit": "Zillow / listing photography",
+      "width": 640,
+      "height": 423,
+      "src": "photos/bosch-more-858-place.jpg",
+      "imageUrl": "https://photos.zillowstatic.com/fp/7bce4ba72da97def8fc3c58cd2669db5-cc_ft_960.jpg",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "859": {
+    "place": {
+      "alt": "Aerial site view of El Compadre · Echo Park",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.253722937137%2C34.07468332743%2C-118.25242293713701%2C34.07558332743&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-859-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.253722937137%2C34.07468332743%2C-118.25242293713701%2C34.07558332743&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "860": {
+    "place": {
+      "alt": "Aerial site view of El Cholo · Western",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.309938685354%2C34.049655048367%2C-118.30863868535401%2C34.050555048367&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "width": 900,
+      "height": 600,
+      "src": "photos/bosch-more-860-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.309938685354%2C34.049655048367%2C-118.30863868535401%2C34.050555048367&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "861": {
+    "place": {
+      "alt": "Pink’s Hot Dogs",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-861-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/pink-s-hot-dogs-inc./w_1920-crm-la-pink-s-famous-hot-dogs-4a32bdfe5056a36_4a32bec1-5056-a36f-2347ac195a422aa9.jpg.webp?itok=pFsbjA2r&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
+  },
+  "864": {
+    "place": {
+      "alt": "Hollywood Forever Cemetery",
+      "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "credit": "Discover Los Angeles / venue photograph",
+      "width": 1200,
+      "height": 515,
+      "src": "photos/bosch-more-864-place.jpg",
+      "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/hollywood-forever-cemetery/w_1920-crm-la-hollywood-forever-cemetery-b537c6d95056a36_b537c85f-5056-a36f-23ae9c61acd33e7e.jpg.webp?itok=vSDCCCnj&width=1600&height=686&fit=crop&quality=78&auto=webp",
+      "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+    }
   }
 }

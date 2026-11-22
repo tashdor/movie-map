@@ -427,6 +427,14 @@
       "scope": "filming-site",
       "sourceUrl": "https://www.zillow.com/homedetails/1621-Vista-Del-Mar-Ave-Los-Angeles-CA-90028/2056443275_zpid/",
       "verifiedOn": "2026-11-20"
+    },
+    {
+      "id": 858,
+      "address": "800 South Plymouth Boulevard, Los Angeles, CA 90005",
+      "url": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+      "scope": "filming-site",
+      "sourceUrl": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+      "verifiedOn": "2026-11-22"
     }
   ],
   "audit": [

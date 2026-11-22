@@ -3337,7 +3337,9 @@
       "people": [
         "Lana Turner",
         "Ed Exley",
-        "Bud White"
+        "Bud White",
+        "Grace Billets",
+        "Harry Bosch"
       ],
       "featured": false,
       "appearances": [
@@ -3375,6 +3377,49 @@
             "source_ids": [
               "confidential_locations"
             ]
+          }
+        },
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry and Grace meet for drinks",
+          "filming_component": "Formosa Cafe",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S3E5 · Blood Under the Bridge"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Grace Billets",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
           }
         }
       ],
@@ -3414,6 +3459,81 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "verification": "Visually checked: Formosa script sign, red exterior, striped awnings and adjoining Pacific Electric railcar at Santa Monica and Formosa.",
           "date": "2023-07-19"
+        }
+      },
+      "placementByTitle": {
+        "L.A. Confidential": {
+          "kind": "filming-proxy",
+          "address": "West Hollywood",
+          "precision": "street-interpolated"
+        },
+        "Bosch": {
+          "kind": "screen",
+          "address": "7156 Santa Monica Boulevard, West Hollywood, CA 90046",
+          "precision": "PointAddress",
+          "sourceIds": [
+            "bosch_more_guide",
+            "bosch_more_eater",
+            "bosch_more_geo_862"
+          ]
+        }
+      },
+      "mediaByTitle": {
+        "L.A. Confidential": {
+          "id": 29,
+          "screen": {
+            "sourceUrl": "https://www.itsfilmedthere.com/2010/02/la-confidential.html",
+            "credit": "L.A. Confidential film frame; ItsFilmedThere",
+            "alt": "Formosa Cafe as Bud White arrives.",
+            "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiYjRVi8pZKy707R-xGSThQK0gcu7uF8hlLqDo0KUGcvLNG4NmQ0TGv1jElRRqU6zdfR1otOSUp7V1FrLSg__13Ajzk8FaW1FEN-G0kpjRRClBuruYunmKQXm1qiGMe3KWdDNvwRE0m7GK/s1600/Formosa.JPG",
+            "src": "photos/a-029-screen.jpg",
+            "width": 840,
+            "height": 348,
+            "title": "L.A. Confidential"
+          },
+          "place": {
+            "src": "photos/29-recent-formosa-2023.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formosa_Cafe,_West_Hollywood_July_2023.jpg",
+            "credit": "Benoît Prieur / Wikimedia Commons",
+            "alt": "Formosa Café exterior and adjoining railway car in July 2023.",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Formosa_Cafe%2C_West_Hollywood_July_2023.jpg",
+            "width": 4030,
+            "height": 2497,
+            "captureDate": "2023-07-19",
+            "dateStatus": "Commons description and original EXIF both give 2023-07-19 11:26:04.",
+            "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "verification": "Visually checked: Formosa script sign, red exterior, striped awnings and adjoining Pacific Electric railcar at Santa Monica and Formosa.",
+            "date": "2023-07-19"
+          }
+        },
+        "Bosch": {
+          "screen": {
+            "alt": "Formosa Cafe in Bosch",
+            "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+            "credit": "Bosch frame / Amazon Studios via Eater LA",
+            "width": 1100,
+            "height": 761,
+            "src": "photos/bosch-more-862-screen.jpg",
+            "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/10647115/BOSCH_305_26000.1.lg.jpg?w=1100",
+            "title": "Bosch",
+            "spoiler": false
+          },
+          "place": {
+            "src": "photos/29-recent-formosa-2023.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formosa_Cafe,_West_Hollywood_July_2023.jpg",
+            "credit": "Benoît Prieur / Wikimedia Commons",
+            "alt": "Formosa Café exterior and adjoining railway car in July 2023.",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Formosa_Cafe%2C_West_Hollywood_July_2023.jpg",
+            "width": 4030,
+            "height": 2497,
+            "captureDate": "2023-07-19",
+            "dateStatus": "Commons description and original EXIF both give 2023-07-19 11:26:04.",
+            "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "verification": "Visually checked: Formosa script sign, red exterior, striped awnings and adjoining Pacific Electric railcar at Santa Monica and Formosa.",
+            "date": "2023-07-19"
+          }
         }
       }
     },
@@ -38649,7 +38769,8 @@
       "short": "Grand Central Market",
       "category": "hangout",
       "categories": [
-        "hangout"
+        "hangout",
+        "event"
       ],
       "address": "Grand Central Market, 317 South Broadway, Los Angeles",
       "area": "Downtown Los Angeles",
@@ -38686,7 +38807,8 @@
       },
       "people": [
         "Mia Dolan",
-        "Sebastian Wilder"
+        "Sebastian Wilder",
+        "Harry Bosch"
       ],
       "featured": false,
       "appearances": [
@@ -38724,6 +38846,43 @@
           "categories": [
             "hangout"
           ]
+        },
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry crosses the market on his way to Angels Flight",
+          "filming_component": "Grand Central Market",
+          "source_ids": [
+            "bosch_more_guide"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide"
+            ]
+          },
+          "episodes": [
+            "S4E1 · Ask the Dust"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "event"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
         }
       ],
       "notes": "",
@@ -38748,6 +38907,67 @@
           "caption": "Site · source photo",
           "width": 1200,
           "height": 900
+        }
+      },
+      "placementByTitle": {
+        "La La Land": {
+          "kind": "screen",
+          "address": "Grand Central Market, 317 South Broadway, Los Angeles",
+          "precision": "building-exterior",
+          "reason": "Mia and Sebastian eat inside Grand Central Market during their summer montage. The named market is retained as the story place.",
+          "sourceIds": [
+            "n2_ll_fo",
+            "n2_ll_script",
+            "n2_geo_esri",
+            "n2_geo_480"
+          ]
+        },
+        "Bosch": {
+          "kind": "screen",
+          "address": "317 South Broadway, Los Angeles, CA 90013",
+          "precision": "PointAddress",
+          "sourceIds": [
+            "bosch_more_guide",
+            "bosch_more_geo_863"
+          ]
+        }
+      },
+      "mediaByTitle": {
+        "La La Land": {
+          "screen": {
+            "imageUrl": "https://screenmusings.org/movie/blu-ray/La-La-Land/images/La-La-Land-343.jpg",
+            "sourceUrl": "https://screenmusings.org/movie/blu-ray/La-La-Land/pages/La-La-Land-343.htm",
+            "credit": "La La Land film frame; Screenmusings",
+            "alt": "La La Land scene",
+            "src": "photos/n480-screen.jpg",
+            "title": "La La Land",
+            "width": 1600,
+            "height": 623
+          },
+          "place": {
+            "imageUrl": "https://filmoblivion.com/wp-content/uploads/2017/12/lalaland32.jpg",
+            "sourceUrl": "https://filmoblivion.com/2017/12/03/la-la-land-2016/",
+            "credit": "Film Oblivion",
+            "alt": "Real filming site",
+            "note": "Source photograph; capture date is not supplied.",
+            "src": "photos/n480-place.jpg",
+            "caption": "Site · source photo",
+            "width": 1200,
+            "height": 900
+          }
+        },
+        "Bosch": {
+          "place": {
+            "imageUrl": "https://filmoblivion.com/wp-content/uploads/2017/12/lalaland32.jpg",
+            "sourceUrl": "https://filmoblivion.com/2017/12/03/la-la-land-2016/",
+            "credit": "Film Oblivion",
+            "alt": "Real filming site",
+            "note": "Source photograph; capture date is not supplied.",
+            "src": "photos/n480-place.jpg",
+            "caption": "Site · source photo",
+            "width": 1200,
+            "height": 900
+          }
         }
       }
     },
@@ -51936,6 +52156,2634 @@
         "note": "Exact crossing unverified; no site photograph is attributed to this event."
       },
       "mapsQuery": "Glendale Freeway, Los Angeles, CA"
+    },
+    {
+      "id": 840,
+      "name": "Amoeba Music · Sunset",
+      "short": "Amoeba Music · Sunset",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "6400 Sunset Boulevard, Los Angeles, CA 90028",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.329048016262,
+        34.097829635301
+      ],
+      "productionCoordinates": [
+        -118.329048016262,
+        34.097829635301
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "6400 Sunset Boulevard, Los Angeles, CA 90028",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_amoeba",
+          "bosch_more_geo_840"
+        ],
+        "reason": "The season-three scene was filmed at the original 6400 Sunset Boulevard Amoeba shop. The 6200 Hollywood Boulevard store opened later and is not this story location."
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Anita Benitez",
+        "Harry Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry and Anita shop for records",
+          "filming_component": "Amoeba Music · Sunset",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_amoeba"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_amoeba"
+            ]
+          },
+          "episodes": [
+            "S3E2 · The Four Last Things"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Anita Benitez",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Aerial site view of Amoeba Music · Sunset",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.329698016262%2C34.097379635300996%2C-118.32839801626201%2C34.098279635301&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-840-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.329698016262%2C34.097379635300996%2C-118.32839801626201%2C34.098279635301&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "6400 Sunset Boulevard, Los Angeles, CA 90028"
+    },
+    {
+      "id": 841,
+      "name": "The Biltmore · Gallery Bar",
+      "short": "The Biltmore · Gallery Bar",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "506 South Grand Avenue, Los Angeles, CA 90071",
+      "area": "Downtown Los Angeles",
+      "coordinates": [
+        -118.254001149095,
+        34.049881167733
+      ],
+      "productionCoordinates": [
+        -118.254001149095,
+        34.049881167733
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "506 South Grand Avenue, Los Angeles, CA 90071",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_841"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Bradley Walker",
+        "Eddie Arceneaux",
+        "George Irving",
+        "Harry Bosch",
+        "Irvin Irving"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "George and Eddie’s bar meeting",
+          "filming_component": "The Biltmore · Gallery Bar",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2015,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S2E1 · Trunk Music"
+          ],
+          "characters": [
+            {
+              "name": "George Irving",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Eddie Arceneaux",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        },
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Irving and Walker’s bar meeting",
+          "filming_component": "The Biltmore · Gallery Bar",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S3E9 · Clear Shot"
+          ],
+          "characters": [
+            {
+              "name": "Irvin Irving",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Bradley Walker",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        },
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry follows Bradley Walker at a fundraiser",
+          "filming_component": "The Biltmore · Gallery Bar",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S4E1 · Ask the Dust"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Bradley Walker",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "The Biltmore · Gallery Bar in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1099,
+          "height": 720,
+          "src": "photos/bosch-more-841-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177838/Screen_Shot_2019_04_19_at_10.25.11_AM.png?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "alt": "The Biltmore · Gallery Bar",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 480,
+          "height": 320,
+          "src": "photos/bosch-more-841-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/images/2019-01/6511738933.jpg.webp?itok=4IlagjkY&width=480&fit=bound&quality=72&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "506 South Grand Avenue, Los Angeles, CA 90071"
+    },
+    {
+      "id": 842,
+      "name": "Howard Elias’s office",
+      "short": "Howard Elias’s office",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "address": "304 South Broadway, Los Angeles, CA 90013",
+      "area": "Downtown Los Angeles",
+      "coordinates": [
+        -118.248008926515,
+        34.050769439922
+      ],
+      "productionCoordinates": [
+        -118.248008926515,
+        34.050769439922
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "304 South Broadway, Los Angeles, CA 90013",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_geo_842"
+        ],
+        "reason": "The law office uses the Bradbury Building’s atrium and upper office space. This is a separate story location from J. F. Sebastian’s apartment in the same physical building."
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Honey Chandler",
+        "Howard Elias"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Elias’s law office in the Bradbury Building",
+          "filming_component": "Howard Elias’s office",
+          "source_ids": [
+            "bosch_more_guide"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide"
+            ]
+          },
+          "episodes": [
+            "S4E2 · Dreams of Bunker Hill"
+          ],
+          "characters": [
+            {
+              "name": "Howard Elias",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Honey Chandler",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "work"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Howard Elias’s office",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-842-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/bradbury-building/w_1920-crm-la-bradbury-building-59ad71995056a36_59ad7657-5056-a36f-23282cbbfba0eac2.jpg.webp?itok=VnqN0g8k&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "304 South Broadway, Los Angeles, CA 90013"
+    },
+    {
+      "id": 843,
+      "name": "Catalina Jazz Club",
+      "short": "Catalina Jazz Club",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "6725 Sunset Boulevard, Los Angeles, CA 90028",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.337182318017,
+        34.098143537575
+      ],
+      "productionCoordinates": [
+        -118.337182318017,
+        34.098143537575
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "6725 Sunset Boulevard, Los Angeles, CA 90028",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_catalina",
+          "bosch_more_geo_843"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Grace Billets",
+        "Harry Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry’s live-jazz nights",
+          "filming_component": "Catalina Jazz Club",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_catalina"
+          ],
+          "story_time": {
+            "year": 2015,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_catalina"
+            ]
+          },
+          "episodes": [
+            "S2E2 · The Thing About Secrets"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Grace Billets",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        },
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry’s New Year’s Eve jazz date",
+          "filming_component": "Catalina Jazz Club",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_catalina"
+          ],
+          "story_time": {
+            "year": 2019,
+            "month": 12,
+            "day": 31,
+            "precision": "day",
+            "certainty": "explicit",
+            "basis": "The seventh-season opener begins on New Year’s Eve 2019; the Catalina jazz date is part of that opening.",
+            "source_ids": [
+              "bosch_more_guide",
+              "bosch_prime_s7"
+            ]
+          },
+          "episodes": [
+            "S7E1 · Brazen"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Catalina Jazz Club",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-843-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/catalina-jazz-club/w_1920-crm-la-catalina-jazz-club-fdd9b9495056a36_fdd9ba41-5056-a36f-23c2f5ce7fb99e39.jpg.webp?itok=zt1jJcGc&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        },
+        "screen": {
+          "width": 568,
+          "height": 320,
+          "sourceUrl": "https://www.youtube.com/watch?v=7oCKJM27vfk&t=12s",
+          "credit": "Bosch season 2 production footage / Bosch TV",
+          "alt": "Grace Kelly performs on the Catalina Jazz Club stage during production of Bosch season 2.",
+          "note": "Production footage published by Bosch TV, 13 August 2015; not a finished-episode frame.",
+          "src": "photos/bosch-more-843-screen.jpg",
+          "title": "Bosch",
+          "spoiler": false
+        }
+      },
+      "mapsQuery": "6725 Sunset Boulevard, Los Angeles, CA 90028"
+    },
+    {
+      "id": 844,
+      "name": "Cole’s French Dip",
+      "short": "Cole’s French Dip",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "118 East 6th Street, Los Angeles, CA 90014",
+      "area": "Downtown Los Angeles",
+      "coordinates": [
+        -118.249632584979,
+        34.044875830433
+      ],
+      "productionCoordinates": [
+        -118.249632584979,
+        34.044875830433
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "118 East 6th Street, Los Angeles, CA 90014",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_844"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Jerry Edgar",
+        "Scott Anderson"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry and Jerry meet reporter Scott Anderson",
+          "filming_component": "Cole’s French Dip",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S3E1 · The Smog Cutter",
+            "S3E2 · The Four Last Things",
+            "S3E4 · El Compadre"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Jerry Edgar",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Scott Anderson",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "Cole’s French Dip in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1100,
+          "height": 649,
+          "src": "photos/bosch-more-844-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/10647087/BOSCH_304_23027.jpg?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/bosch-more-844-place.jpg",
+          "sourceUrl": "https://la.eater.com/restaurant-openings/308442/coles-french-dip-reopening-downtown-los-angeles",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/2026/11/10.28.26-ColesPR-75.jpg?quality=90&strip=all&crop=0%2C46.852729063747%2C100%2C34.921056937173&w=1200",
+          "credit": "Cole’s / Eater LA",
+          "alt": "Cole’s exterior photographed for its November 2026 reopening.",
+          "width": 1200,
+          "height": 611,
+          "dateStatus": "Image capture date not supplied; publication date stated in caption."
+        }
+      },
+      "mapsQuery": "118 East 6th Street, Los Angeles, CA 90014"
+    },
+    {
+      "id": 845,
+      "name": "Café Demitasse · Little Tokyo",
+      "short": "Café Demitasse · Little Tokyo",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "135 South San Pedro Street, Los Angeles, CA 90012",
+      "area": "Little Tokyo",
+      "coordinates": [
+        -118.241708585174,
+        34.049766251841
+      ],
+      "productionCoordinates": [
+        -118.241708585174,
+        34.049766251841
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "135 South San Pedro Street, Los Angeles, CA 90012",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_locator",
+          "bosch_more_geo_845"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Irvin Irving",
+        "Jerry Edgar",
+        "Jun Park"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Irving and Jun’s coffee shop",
+          "filming_component": "Café Demitasse · Little Tokyo",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S3E4 · El Compadre"
+          ],
+          "characters": [
+            {
+              "name": "Irvin Irving",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Jun Park",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        },
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry and Jerry’s meeting with McCurdy",
+          "filming_component": "Café Demitasse · Little Tokyo",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S6E1 · The Overlook"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Jerry Edgar",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "Café Demitasse · Little Tokyo in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1100,
+          "height": 761,
+          "src": "photos/bosch-more-845-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/10647077/BOSCH_304_23559.lg.jpg?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "alt": "Aerial site view of Café Demitasse · Little Tokyo",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.24235858517399%2C34.049316251841%2C-118.241058585174%2C34.050216251841&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-845-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.24235858517399%2C34.049316251841%2C-118.241058585174%2C34.050216251841&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "135 South San Pedro Street, Los Angeles, CA 90012"
+    },
+    {
+      "id": 846,
+      "name": "Jar",
+      "short": "Jar",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "8225 Beverly Boulevard, Los Angeles, CA 90048",
+      "area": "Beverly Grove",
+      "coordinates": [
+        -118.368731214837,
+        34.076244558243
+      ],
+      "productionCoordinates": [
+        -118.368731214837,
+        34.076244558243
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "8225 Beverly Boulevard, Los Angeles, CA 90048",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_846"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Irvin Irving",
+        "Jun Park"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Irving and Jun’s dinner date",
+          "filming_component": "Jar",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S4E9 · Dark Sky"
+          ],
+          "characters": [
+            {
+              "name": "Irvin Irving",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Jun Park",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "Jar in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1098,
+          "height": 700,
+          "src": "photos/bosch-more-846-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177827/Screen_Shot_2019_04_19_at_10.20.43_AM.png?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/bosch-more-846-place.jpg",
+          "sourceUrl": "https://laist.com/news/food/restaurant-owners-breathing-easier-as-al-fresco-dining-moves-closer-to-becoming-permanent",
+          "imageUrl": "https://scpr.brightspotcdn.com/dims4/default/90410c2/2147483647/strip/true/crop/2700x1418+0+293/resize/1200x630!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F4b%2F0d%2F53ef48ba43b38d39bf1a350b2ae9%2F0q6a6039.jpg",
+          "credit": "Ann Fishbein / Courtesy of Jar via LAist",
+          "alt": "Jar’s Beverly Boulevard exterior and outdoor seating, published May 2023.",
+          "width": 1200,
+          "height": 630,
+          "dateStatus": "Image capture date not supplied; publication date stated in caption."
+        }
+      },
+      "mapsQuery": "8225 Beverly Boulevard, Los Angeles, CA 90048"
+    },
+    {
+      "id": 847,
+      "name": "Swingers Diner",
+      "short": "Swingers Diner",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "8020 Beverly Boulevard, Los Angeles, CA 90048",
+      "area": "Beverly Grove",
+      "coordinates": [
+        -118.364540263249,
+        34.075933924912
+      ],
+      "productionCoordinates": [
+        -118.364540263249,
+        34.075933924912
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "8020 Beverly Boulevard, Los Angeles, CA 90048",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_847"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Grace Billets",
+        "Jerry Edgar"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Jerry and Grace’s coffee meetings",
+          "filming_component": "Swingers Diner",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S3E3 · God Sees",
+            "S3E4 · El Compadre"
+          ],
+          "characters": [
+            {
+              "name": "Jerry Edgar",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Grace Billets",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "Swingers Diner in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1099,
+          "height": 704,
+          "src": "photos/bosch-more-847-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177876/Screen_Shot_2019_04_19_at_10.38.53_AM.png?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "alt": "Swingers Diner",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-847-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/swingers-diner/w_1920-crm-la-swingers-diner_49762e91-5056-a36f-2395334bb71bb017-49762c8f5056a36_4976420e-5056-a36f-23f24d88179bada6.png.webp?itok=rmKGi1ag&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "8020 Beverly Boulevard, Los Angeles, CA 90048"
+    },
+    {
+      "id": 848,
+      "name": "Cactus Taqueria #1",
+      "short": "Cactus Taqueria #1",
+      "category": "event",
+      "categories": [
+        "event"
+      ],
+      "address": "950 Vine Street, Los Angeles, CA 90038",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.326250639896,
+        34.088367262896
+      ],
+      "productionCoordinates": [
+        -118.326250639896,
+        34.088367262896
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "950 Vine Street, Los Angeles, CA 90038",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_848"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Julia Brasher"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry responds to an officer’s backup call",
+          "filming_component": "Cactus Taqueria #1",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2014,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S1E2 · Lost Light"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Julia Brasher",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "event"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "Cactus Taqueria #1 in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1100,
+          "height": 753,
+          "src": "photos/bosch-more-848-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177976/Cactus.jpg?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "alt": "Aerial site view of Cactus Taqueria #1",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.326900639896%2C34.087917262896%2C-118.32560063989601%2C34.088817262896&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-848-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.326900639896%2C34.087917262896%2C-118.32560063989601%2C34.088817262896&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "950 Vine Street, Los Angeles, CA 90038"
+    },
+    {
+      "id": 849,
+      "name": "The Smog Cutter",
+      "short": "The Smog Cutter",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "864 North Virgil Avenue, Los Angeles, CA 90029",
+      "area": "East Hollywood",
+      "coordinates": [
+        -118.286719405226,
+        34.087287170853
+      ],
+      "productionCoordinates": [
+        -118.286719405226,
+        34.087287170853
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "864 North Virgil Avenue, Los Angeles, CA 90029",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_849"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Ed Gunn",
+        "Harry Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Ed Gunn’s bar",
+          "filming_component": "The Smog Cutter",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S3E1 · The Smog Cutter"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Ed Gunn",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "The Smog Cutter in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1099,
+          "height": 669,
+          "src": "photos/bosch-more-849-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177859/Screen_Shot_2019_04_19_at_10.34.58_AM.png?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "alt": "Aerial site view of The Smog Cutter",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.28736940522599%2C34.086837170853%2C-118.286069405226%2C34.087737170853&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-849-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.28736940522599%2C34.086837170853%2C-118.286069405226%2C34.087737170853&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "864 North Virgil Avenue, Los Angeles, CA 90029"
+    },
+    {
+      "id": 850,
+      "name": "Original Tommy’s · Beverly & Rampart",
+      "short": "Original Tommy’s · Beverly & Rampart",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "2575 Beverly Boulevard, Los Angeles, CA 90057",
+      "area": "Historic Filipinotown",
+      "coordinates": [
+        -118.276240936609,
+        34.069605252738
+      ],
+      "productionCoordinates": [
+        -118.276240936609,
+        34.069605252738
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "2575 Beverly Boulevard, Los Angeles, CA 90057",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_850"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Brad Conniff",
+        "Julie Espinosa"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Conniff and Espinosa’s burger stop",
+          "filming_component": "Original Tommy’s · Beverly & Rampart",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "Season 3"
+          ],
+          "characters": [
+            {
+              "name": "Brad Conniff",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Julie Espinosa",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "Original Tommy’s · Beverly & Rampart in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1099,
+          "height": 646,
+          "src": "photos/bosch-more-850-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16177929/Screen_Shot_2019_04_19_at_11.02.22_AM.png?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "alt": "Aerial site view of Original Tommy’s · Beverly & Rampart",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.27689093660899%2C34.069155252738%2C-118.275590936609%2C34.070055252738&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-850-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.27689093660899%2C34.069155252738%2C-118.275590936609%2C34.070055252738&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "2575 Beverly Boulevard, Los Angeles, CA 90057"
+    },
+    {
+      "id": 851,
+      "name": "Shake Shack · West Hollywood",
+      "short": "Shake Shack · West Hollywood",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "8520 Santa Monica Boulevard, West Hollywood, CA 90069",
+      "area": "West Hollywood",
+      "coordinates": [
+        -118.377319983382,
+        34.088584982831
+      ],
+      "productionCoordinates": [
+        -118.377319983382,
+        34.088584982831
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "8520 Santa Monica Boulevard, West Hollywood, CA 90069",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_geo_851"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Anita Benitez",
+        "Harry Bosch",
+        "Maddie Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry, Maddie and Anita wait for burgers",
+          "filming_component": "Shake Shack · West Hollywood",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater"
+          ],
+          "story_time": {
+            "year": 2017,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater"
+            ]
+          },
+          "episodes": [
+            "S3E5 · Blood Under the Bridge"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Maddie Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Anita Benitez",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "screen": {
+          "alt": "Shake Shack · West Hollywood in Bosch",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Bosch frame / Amazon Studios via Eater LA",
+          "width": 1100,
+          "height": 773,
+          "src": "photos/bosch-more-851-screen.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16178022/ShakeShack1.jpg?w=1100",
+          "title": "Bosch",
+          "spoiler": false
+        },
+        "place": {
+          "alt": "Aerial site view of Shake Shack · West Hollywood",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37796998338199%2C34.088134982831%2C-118.376669983382%2C34.089034982831&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-851-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37796998338199%2C34.088134982831%2C-118.376669983382%2C34.089034982831&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "8520 Santa Monica Boulevard, West Hollywood, CA 90069"
+    },
+    {
+      "id": 852,
+      "name": "NORMS · La Cienega",
+      "short": "NORMS · La Cienega",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "470 North La Cienega Boulevard, Los Angeles, CA 90048",
+      "area": "Beverly Grove",
+      "coordinates": [
+        -118.37636704481,
+        34.079939007796
+      ],
+      "productionCoordinates": [
+        -118.37636704481,
+        34.079939007796
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "470 North La Cienega Boulevard, Los Angeles, CA 90048",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_locator",
+          "bosch_more_geo_852"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Eleanor Wish",
+        "Harry Bosch",
+        "Nate Tyler"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry’s breakfasts with Eleanor and reporter Nate Tyler",
+          "filming_component": "NORMS · La Cienega",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2014,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S1E8 · High Low",
+            "S1E9 · The Magic Castle"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Eleanor Wish",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Nate Tyler",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Aerial site view of NORMS · La Cienega",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37701704480999%2C34.079489007796%2C-118.37571704481%2C34.080389007796&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-852-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.37701704480999%2C34.079489007796%2C-118.37571704481%2C34.080389007796&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "470 North La Cienega Boulevard, Los Angeles, CA 90048"
+    },
+    {
+      "id": 853,
+      "name": "Nickel Diner",
+      "short": "Nickel Diner",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "524 South Main Street, Los Angeles, CA 90013",
+      "area": "Downtown Los Angeles",
+      "coordinates": [
+        -118.248885003034,
+        34.046000891387
+      ],
+      "productionCoordinates": [
+        -118.248885003034,
+        34.046000891387
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "524 South Main Street, Los Angeles, CA 90013",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_eater",
+          "bosch_more_locator",
+          "bosch_more_geo_853"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Maddie Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry and Maddie’s milkshake stop",
+          "filming_component": "Nickel Diner",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2015,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S2E9 · Queen of Martyrs"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Maddie Bosch",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        },
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry’s meeting with Charles",
+          "filming_component": "Nickel Diner",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_eater",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_eater",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S6E8 · Copy Cat"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "The Nickel Diner dining room",
+          "sourceUrl": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+          "credit": "Nickel Diner official photograph via Eater LA",
+          "width": 1100,
+          "height": 733,
+          "src": "photos/bosch-more-853-place.jpg",
+          "imageUrl": "https://platform.la.eater.com/wp-content/uploads/sites/26/chorus/uploads/chorus_asset/file/16018124/Nickel2_679.jpg?w=1100",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "524 South Main Street, Los Angeles, CA 90013"
+    },
+    {
+      "id": 854,
+      "name": "The Record Parlour",
+      "short": "The Record Parlour",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "6408 Selma Avenue, Los Angeles, CA 90028",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.329901964557,
+        34.099667283753
+      ],
+      "productionCoordinates": [
+        -118.329901964557,
+        34.099667283753
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "6408 Selma Avenue, Los Angeles, CA 90028",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_locator",
+          "bosch_more_parlour",
+          "bosch_more_geo_854"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Antonio Valens",
+        "Maddie Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Maddie shares Harry’s love of jazz records",
+          "filming_component": "The Record Parlour",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_locator",
+            "bosch_more_parlour"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_locator",
+              "bosch_more_parlour"
+            ]
+          },
+          "episodes": [
+            "S6E4 · Part of the Deal"
+          ],
+          "characters": [
+            {
+              "name": "Maddie Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Antonio Valens",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Aerial site view of The Record Parlour",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.33055196455699%2C34.099217283753%2C-118.329251964557%2C34.100117283753&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-854-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.33055196455699%2C34.099217283753%2C-118.329251964557%2C34.100117283753&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "6408 Selma Avenue, Los Angeles, CA 90028"
+    },
+    {
+      "id": 855,
+      "name": "Lost Property Bar",
+      "short": "Lost Property Bar",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "1704 Vine Street, Los Angeles, CA 90028",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.326504527743,
+        34.102113165009
+      ],
+      "productionCoordinates": [
+        -118.326504527743,
+        34.102113165009
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "1704 Vine Street, Los Angeles, CA 90028",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_locator",
+          "bosch_more_geo_855"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Sylvia Reece"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry and Sylvia Reece meet for a drink",
+          "filming_component": "Lost Property Bar",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S6E6 · The Ace Hotel"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Sylvia Reece",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Lost Property Bar",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-855-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/lost-property-bar/w_1920-crm-la-lost-property-bar-fcf5c42b5056a36_fcf5c542-5056-a36f-23bdf238942ffb72.jpg.webp?itok=95SRNC71&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "1704 Vine Street, Los Angeles, CA 90028"
+    },
+    {
+      "id": 856,
+      "name": "The Three Clubs",
+      "short": "The Three Clubs",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "1123 Vine Street, Los Angeles, CA 90038",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.326846174117,
+        34.091396608432
+      ],
+      "productionCoordinates": [
+        -118.326846174117,
+        34.091396608432
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "1123 Vine Street, Los Angeles, CA 90038",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_locator",
+          "bosch_more_geo_856"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "George Langworthy",
+        "Harry Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry meets private investigator George Langworthy",
+          "filming_component": "The Three Clubs",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S6E3 · Three Widows"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "George Langworthy",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "The Three Clubs",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-856-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/the-three-clubs/w_1920-crm-la-the-three-clubs-9b28ec8f5056a36_9b28ee62-5056-a36f-23dfefa09f42dec1.jpg.webp?itok=XFS-zx92&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "1123 Vine Street, Los Angeles, CA 90038"
+    },
+    {
+      "id": 857,
+      "name": "Ace Hotel & United Artists Theatre",
+      "short": "Ace Hotel & United Artists Theatre",
+      "category": "event",
+      "categories": [
+        "event"
+      ],
+      "address": "929 South Broadway, Los Angeles, CA 90015",
+      "area": "Downtown Los Angeles",
+      "coordinates": [
+        -118.257182500445,
+        34.041776705553
+      ],
+      "productionCoordinates": [
+        -118.257182500445,
+        34.041776705553
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "929 South Broadway, Los Angeles, CA 90015",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_locator",
+          "bosch_more_geo_857"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Jerry Edgar",
+        "Sylvia Reece"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry, Jerry and Reece’s pursuit through the hotel and theatre",
+          "filming_component": "Ace Hotel & United Artists Theatre",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S6E6 · The Ace Hotel"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Jerry Edgar",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Sylvia Reece",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "event"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Ace Hotel & United Artists Theatre",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-857-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/the-united-theater-on-broadway/w_1920-crm-la-img_9553-la-tour-_a9745e12-595c-4fed-bd0d9a20543aa5b7_0b4e8f97-3a5e-48ff-89a038e11466c278.jpg.webp?itok=B0I0XcA8&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "929 South Broadway, Los Angeles, CA 90015"
+    },
+    {
+      "id": 858,
+      "name": "Irvin Irving’s home",
+      "short": "Irvin Irving’s home",
+      "category": "home",
+      "categories": [
+        "home"
+      ],
+      "address": "800 South Plymouth Boulevard, Los Angeles, CA 90005",
+      "area": "Windsor Village",
+      "coordinates": [
+        -118.32359265458,
+        34.059559667511
+      ],
+      "productionCoordinates": [
+        -118.32359265458,
+        34.059559667511
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "filming-proxy",
+        "address": "Los Angeles · Windsor Village filming proxy",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_locator",
+          "bosch_more_irving",
+          "bosch_more_zillow",
+          "bosch_more_geo_858"
+        ],
+        "reason": "Identified filming site for the Los Angeles story scene. The series does not independently establish this real street address as the character’s canonical address."
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch",
+        "Irvin Irving",
+        "Jun Park"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Irving’s home and courtyard",
+          "filming_component": "Irvin Irving’s home",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_locator",
+            "bosch_more_irving",
+            "bosch_more_zillow"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_locator",
+              "bosch_more_irving",
+              "bosch_more_zillow"
+            ]
+          },
+          "episodes": [
+            "S6E1 · The Overlook",
+            "S6E5 · Money, Honey",
+            "S6E8 · Copy Cat"
+          ],
+          "characters": [
+            {
+              "name": "Irvin Irving",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Jun Park",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "home"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "The courtyard residence at 800 South Plymouth Boulevard",
+          "sourceUrl": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+          "credit": "Zillow / listing photography",
+          "width": 640,
+          "height": 423,
+          "src": "photos/bosch-more-858-place.jpg",
+          "imageUrl": "https://photos.zillowstatic.com/fp/7bce4ba72da97def8fc3c58cd2669db5-cc_ft_960.jpg",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "800 South Plymouth Boulevard, Los Angeles, CA 90005",
+      "propertyLinks": [
+        {
+          "address": "800 South Plymouth Boulevard, Los Angeles, CA 90005",
+          "url": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+          "scope": "filming-site",
+          "sourceUrl": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+          "verifiedOn": "2026-11-22",
+          "price": {
+            "amount": 3772200,
+            "currency": "USD",
+            "kind": "zestimate",
+            "checkedOn": "2026-11-22",
+            "sourceUrl": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/"
+          }
+        }
+      ]
+    },
+    {
+      "id": 859,
+      "name": "El Compadre · Echo Park",
+      "short": "El Compadre · Echo Park",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "1449 West Sunset Boulevard, Los Angeles, CA 90026",
+      "area": "Echo Park",
+      "coordinates": [
+        -118.253072937137,
+        34.07513332743
+      ],
+      "productionCoordinates": [
+        -118.253072937137,
+        34.07513332743
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "filming-proxy",
+        "address": "Los Angeles · Echo Park filming proxy",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_locator",
+          "bosch_more_compadre",
+          "bosch_more_geo_859"
+        ],
+        "reason": "The season-six episode locator identifies the Echo Park branch at 1449 West Sunset Boulevard. A broader tourism guide links the scene to the Hollywood branch; that conflicting Hollywood address is not used."
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Antonio Valens",
+        "Harry Bosch",
+        "Maddie Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Harry, Maddie and Antonio’s dinner",
+          "filming_component": "El Compadre · Echo Park",
+          "source_ids": [
+            "bosch_more_locator",
+            "bosch_more_compadre"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_locator",
+              "bosch_more_compadre"
+            ]
+          },
+          "episodes": [
+            "S6E4 · Part of the Deal"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Maddie Bosch",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Antonio Valens",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Aerial site view of El Compadre · Echo Park",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.253722937137%2C34.07468332743%2C-118.25242293713701%2C34.07558332743&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-859-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.253722937137%2C34.07468332743%2C-118.25242293713701%2C34.07558332743&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "1449 West Sunset Boulevard, Los Angeles, CA 90026"
+    },
+    {
+      "id": 860,
+      "name": "El Cholo · Western",
+      "short": "El Cholo · Western",
+      "category": "event",
+      "categories": [
+        "event"
+      ],
+      "address": "1121 South Western Avenue, Los Angeles, CA 90006",
+      "area": "Harvard Heights",
+      "coordinates": [
+        -118.309288685354,
+        34.050105048367
+      ],
+      "productionCoordinates": [
+        -118.309288685354,
+        34.050105048367
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "1121 South Western Avenue, Los Angeles, CA 90006",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_geo_860"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Harry Bosch"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Las Palmas gang meeting",
+          "filming_component": "El Cholo · Western",
+          "source_ids": [
+            "bosch_more_guide"
+          ],
+          "story_time": {
+            "year": 2020,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide"
+            ]
+          },
+          "episodes": [
+            "S7E8 · Por Sonia"
+          ],
+          "characters": [
+            {
+              "name": "Harry Bosch",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "event"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Aerial site view of El Cholo · Western",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.309938685354%2C34.049655048367%2C-118.30863868535401%2C34.050555048367&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "width": 900,
+          "height": 600,
+          "src": "photos/bosch-more-860-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.309938685354%2C34.049655048367%2C-118.30863868535401%2C34.050555048367&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "1121 South Western Avenue, Los Angeles, CA 90006"
+    },
+    {
+      "id": 861,
+      "name": "Pink’s Hot Dogs",
+      "short": "Pink’s Hot Dogs",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "709 North La Brea Avenue, Los Angeles, CA 90038",
+      "area": "Fairfax",
+      "coordinates": [
+        -118.344253375355,
+        34.083842376286
+      ],
+      "productionCoordinates": [
+        -118.344253375355,
+        34.083842376286
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "709 North La Brea Avenue, Los Angeles, CA 90038",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_geo_861"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Grace Billets",
+        "Julia Brasher"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Grace and Julia’s lunch",
+          "filming_component": "Pink’s Hot Dogs",
+          "source_ids": [
+            "bosch_more_guide"
+          ],
+          "story_time": {
+            "year": 2020,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide"
+            ]
+          },
+          "episodes": [
+            "S7E5 · Jury’s Still Out"
+          ],
+          "characters": [
+            {
+              "name": "Grace Billets",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Julia Brasher",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Pink’s Hot Dogs",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-861-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/pink-s-hot-dogs-inc./w_1920-crm-la-pink-s-famous-hot-dogs-4a32bdfe5056a36_4a32bec1-5056-a36f-2347ac195a422aa9.jpg.webp?itok=pFsbjA2r&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "709 North La Brea Avenue, Los Angeles, CA 90038"
+    },
+    {
+      "id": 864,
+      "name": "Hollywood Forever Cemetery",
+      "short": "Hollywood Forever Cemetery",
+      "category": "event",
+      "categories": [
+        "event"
+      ],
+      "address": "6000 Santa Monica Boulevard, Los Angeles, CA 90038",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.319701607488,
+        34.088881408837
+      ],
+      "productionCoordinates": [
+        -118.319701607488,
+        34.088881408837
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "filming-proxy",
+        "address": "Los Angeles · Hollywood filming proxy",
+        "precision": "PointAddress",
+        "sourceIds": [
+          "bosch_more_guide",
+          "bosch_more_locator",
+          "bosch_more_geo_864"
+        ],
+        "reason": "Identified filming site for the Los Angeles story scene. The series does not independently establish this real street address as the character’s canonical address."
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Irvin Irving"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Bosch",
+          "release_year": 2014,
+          "medium": "television",
+          "story_role": "Irving’s cemetery visit",
+          "filming_component": "Hollywood Forever Cemetery",
+          "source_ids": [
+            "bosch_more_guide",
+            "bosch_more_locator"
+          ],
+          "story_time": {
+            "year": 2019,
+            "precision": "year",
+            "certainty": "approximate",
+            "basis": "Editorial season-era estimate, aligned with the atlas’s original-series chronology and the New Year’s Eve 2019 opening of season 7. Not a filming date or a verified date for this scene.",
+            "source_ids": [
+              "bosch_series_chronology",
+              "bosch_prime_s7",
+              "bosch_more_guide",
+              "bosch_more_locator"
+            ]
+          },
+          "episodes": [
+            "S6E5 · Money, Honey"
+          ],
+          "characters": [
+            {
+              "name": "Irvin Irving",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "event"
+          ],
+          "storySetting": {
+            "name": "Los Angeles, California",
+            "canonicalLA": true
+          }
+        }
+      ],
+      "media": {
+        "place": {
+          "alt": "Hollywood Forever Cemetery",
+          "sourceUrl": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+          "credit": "Discover Los Angeles / venue photograph",
+          "width": 1200,
+          "height": 515,
+          "src": "photos/bosch-more-864-place.jpg",
+          "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/hollywood-forever-cemetery/w_1920-crm-la-hollywood-forever-cemetery-b537c6d95056a36_b537c85f-5056-a36f-23ae9c61acd33e7e.jpg.webp?itok=vSDCCCnj&width=1600&height=686&fit=crop&quality=78&auto=webp",
+          "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
+        }
+      },
+      "mapsQuery": "6000 Santa Monica Boulevard, Los Angeles, CA 90038"
     }
   ],
   "journeys": [
@@ -57730,6 +60578,210 @@
       "title": "L.A. County: Center Green parcel 4337017042",
       "url": "https://cache.gis.lacounty.gov/cache/rest/services/LACounty_Cache/LACounty_Parcel/FeatureServer/0/query?where=AIN%3D%274337017042%27&outFields=AIN%2CSitusFullAddress%2CCENTER_LAT%2CCENTER_LON&outSR=4326&returnGeometry=true&f=json",
       "source_type": "county parcel geometry"
+    },
+    {
+      "id": "bosch_more_guide",
+      "title": "Discover Los Angeles: Bosch venues and episode contexts",
+      "url": "https://www.discoverlosangeles.com/visit/bosch-los-angeles-filming-locations",
+      "source_type": "tourism-board location guide; episode scenes and named venues"
+    },
+    {
+      "id": "bosch_more_eater",
+      "title": "Eater LA: Bosch restaurants, bars and screen images",
+      "url": "https://la.eater.com/maps/bosch-amazon-prime-show-restaurants-bars-film-locations",
+      "source_type": "location reporting with episode frames and production stills"
+    },
+    {
+      "id": "bosch_more_locator",
+      "title": "90210Locations: Bosch addresses and season-six scene list",
+      "url": "https://filming.90210locations.info/tv-locations/bosch",
+      "source_type": "episode-specific filming-location research"
+    },
+    {
+      "id": "bosch_more_amoeba",
+      "title": "The Four Last Things: original Amoeba Music at 6400 Sunset",
+      "url": "https://www.imdb.com/title/tt5733742/locations/",
+      "source_type": "episode location listing; confirms former store, not relocated Hollywood shop"
+    },
+    {
+      "id": "bosch_more_catalina",
+      "title": "Bosch TV: Grace Kelly filming at Catalina Jazz Club, season 2 episode 2",
+      "url": "https://www.youtube.com/watch?v=7oCKJM27vfk",
+      "source_type": "producer-published on-location production footage"
+    },
+    {
+      "id": "bosch_more_parlour",
+      "title": "Michael Connelly production journal: The Record Parlour, 9 September 2019",
+      "url": "https://www.michaelconnelly.com/bosch-tv/",
+      "source_type": "creator production journal; identifies Record Parlour and Maddie scene"
+    },
+    {
+      "id": "bosch_more_irving",
+      "title": "L.A. City Planning: Ruskin Art Club / 800 South Plymouth Boulevard",
+      "url": "https://planning.lacity.gov/StaffRpt/CHC/8-21-14/CHC-1997-2165.pdf",
+      "source_type": "municipal historic-resource and parcel record; real property identity only"
+    },
+    {
+      "id": "bosch_more_zillow",
+      "title": "Zillow: 800 South Plymouth Boulevard property and Zestimate snapshot",
+      "url": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+      "source_type": "exact-property page; address, parcel and price checked 22 November 2026"
+    },
+    {
+      "id": "bosch_more_compadre",
+      "title": "El Compadre: Echo Park branch at 1449 West Sunset Boulevard",
+      "url": "https://elcompadrerestaurant.com/echo-park",
+      "source_type": "venue address; paired with episode-specific Echo Park filming evidence"
+    },
+    {
+      "id": "bosch_more_geo_840",
+      "title": "Address point: 6400 Sunset Boulevard, Los Angeles, CA 90028",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6400+Sunset+Boulevard%2C+Los+Angeles%2C+CA+90028&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_841",
+      "title": "Address point: 506 South Grand Avenue, Los Angeles, CA 90071",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=506+South+Grand+Avenue%2C+Los+Angeles%2C+CA+90071&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_842",
+      "title": "Address point: 304 South Broadway, Los Angeles, CA 90013",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=304+South+Broadway%2C+Los+Angeles%2C+CA+90013&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_843",
+      "title": "Address point: 6725 Sunset Boulevard, Los Angeles, CA 90028",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6725+Sunset+Boulevard%2C+Los+Angeles%2C+CA+90028&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_844",
+      "title": "Address point: 118 East 6th Street, Los Angeles, CA 90014",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=118+East+6th+Street%2C+Los+Angeles%2C+CA+90014&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_845",
+      "title": "Address point: 135 South San Pedro Street, Los Angeles, CA 90012",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=135+South+San+Pedro+Street%2C+Los+Angeles%2C+CA+90012&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_846",
+      "title": "Address point: 8225 Beverly Boulevard, Los Angeles, CA 90048",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=8225+Beverly+Boulevard%2C+Los+Angeles%2C+CA+90048&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_847",
+      "title": "Address point: 8020 Beverly Boulevard, Los Angeles, CA 90048",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=8020+Beverly+Boulevard%2C+Los+Angeles%2C+CA+90048&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_848",
+      "title": "Address point: 950 Vine Street, Los Angeles, CA 90038",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=950+Vine+Street%2C+Los+Angeles%2C+CA+90038&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_849",
+      "title": "Address point: 864 North Virgil Avenue, Los Angeles, CA 90029",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=864+North+Virgil+Avenue%2C+Los+Angeles%2C+CA+90029&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_850",
+      "title": "Address point: 2575 Beverly Boulevard, Los Angeles, CA 90057",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2575+Beverly+Boulevard%2C+Los+Angeles%2C+CA+90057&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_851",
+      "title": "Address point: 8520 Santa Monica Boulevard, West Hollywood, CA 90069",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=8520+Santa+Monica+Boulevard%2C+West+Hollywood%2C+CA+90069&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_852",
+      "title": "Address point: 470 North La Cienega Boulevard, Los Angeles, CA 90048",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=470+North+La+Cienega+Boulevard%2C+Los+Angeles%2C+CA+90048&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_853",
+      "title": "Address point: 524 South Main Street, Los Angeles, CA 90013",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=524+South+Main+Street%2C+Los+Angeles%2C+CA+90013&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_854",
+      "title": "Address point: 6408 Selma Avenue, Los Angeles, CA 90028",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6408+Selma+Avenue%2C+Los+Angeles%2C+CA+90028&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_855",
+      "title": "Address point: 1704 Vine Street, Los Angeles, CA 90028",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1704+Vine+Street%2C+Los+Angeles%2C+CA+90028&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_856",
+      "title": "Address point: 1123 Vine Street, Los Angeles, CA 90038",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1123+Vine+Street%2C+Los+Angeles%2C+CA+90038&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_857",
+      "title": "Address point: 929 South Broadway, Los Angeles, CA 90015",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=929+South+Broadway%2C+Los+Angeles%2C+CA+90015&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_858",
+      "title": "Address point: 800 South Plymouth Boulevard, Los Angeles, CA 90005",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=800+South+Plymouth+Boulevard%2C+Los+Angeles%2C+CA+90005&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_859",
+      "title": "Address point: 1449 West Sunset Boulevard, Los Angeles, CA 90026",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1449+West+Sunset+Boulevard%2C+Los+Angeles%2C+CA+90026&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_860",
+      "title": "Address point: 1121 South Western Avenue, Los Angeles, CA 90006",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1121+South+Western+Avenue%2C+Los+Angeles%2C+CA+90006&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_861",
+      "title": "Address point: 709 North La Brea Avenue, Los Angeles, CA 90038",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=709+North+La+Brea+Avenue%2C+Los+Angeles%2C+CA+90038&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_862",
+      "title": "Address point: 7156 Santa Monica Boulevard, West Hollywood, CA 90046",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7156+Santa+Monica+Boulevard%2C+West+Hollywood%2C+CA+90046&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_863",
+      "title": "Address point: 317 South Broadway, Los Angeles, CA 90013",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=317+South+Broadway%2C+Los+Angeles%2C+CA+90013&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "bosch_more_geo_864",
+      "title": "Address point: 6000 Santa Monica Boulevard, Los Angeles, CA 90038",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6000+Santa+Monica+Boulevard%2C+Los+Angeles%2C+CA+90038&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
+      "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
     },
     {
       "id": "story_pins_mulholland_script",

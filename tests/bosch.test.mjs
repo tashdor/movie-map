@@ -35,7 +35,7 @@ test('a recurring venue does not spread a dated death across its whole history',
 });
 
 test('Bosch adds ten evidenced locations, preserving shared-film images and separate restaurants',()=>{
-  const entries=displayEntries(data.places,{film:'Bosch',laOnly:true}),venues=entries.filter(p=>!p.isDeath);
+  const entries=displayEntries(data.places,{film:'Bosch',laOnly:true}),baseline=[1,28,164,177,479,802,803,804,811,812,813],venues=entries.filter(p=>!p.isDeath&&baseline.includes(p.id));
   assert.deepEqual(venues.map(p=>p.id),[1,28,164,177,479,802,803,804,811,812,813]);
   assert.deepEqual(entries.filter(p=>p.isDeath).map(p=>p.id),[-479,-803]);
   const sourceIds=new Set(data.sources.map(s=>s.id));

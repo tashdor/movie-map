@@ -117,7 +117,9 @@ test('story evidence overrides contradictory production coordinates',()=>{
   assert.equal(get(45).appearances.length,1);
   assert.equal(filterPlaces(data.places,{film:'Falling Down'}).some(p=>p.id===92),false);
 });
-test('directory photos are local and attributed, with audited unverified-site and Bosch/Frolic photo gaps explicit',()=>{
+test('directory photos are local and attributed, with audited site and Bosch screen-image gaps explicit',()=>{
+  const additions=JSON.parse(fs.readFileSync(new URL('../research/bosch-more-locations.json',import.meta.url)));
+  const screenGaps=new Map(additions.mediaGaps.map(gap=>[additions.places.find(p=>p.id===gap.id).mergeInto||gap.id,gap]));
   for(const p of data.places)for(const pair of [p.media,...Object.values(p.mediaByTitle||{})])for(const [kind,photo] of [['screen',pair?.screen],['place',pair?.place],...(pair?.screenGallery||[]).map(p=>['gallery',p])]){
     if(p.id===837&&kind==='place'){
       assert.equal(p.coordinates,null);
@@ -130,6 +132,11 @@ test('directory photos are local and attributed, with audited unverified-site an
       assert.equal(photo,undefined);
       const research=JSON.parse(fs.readFileSync(new URL('../research/bosch-haunts.json',import.meta.url)));
       assert.match(research.audit.find(p=>p.id===801).mediaStatus,/frame remains unverified/);
+      continue;
+    }
+    if(kind==='screen'&&screenGaps.has(p.id)&&(pair===p.mediaByTitle?.Bosch||p.appearances.every(a=>a.title==='Bosch'))){
+      assert.equal(photo,undefined,'Remove the gap audit when a verified Bosch image is added');
+      assert.match(screenGaps.get(p.id).reason,/screen frame was not verified/);
       continue;
     }
     assert.ok(photo?.src,`${p.id}: ${kind}`);

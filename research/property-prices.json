@@ -982,6 +982,17 @@
       "checkedOn": "2026-11-20",
       "sourceUrl": "https://www.zillow.com/homedetails/1621-Vista-Del-Mar-Ave-Los-Angeles-CA-90028/2056443275_zpid/",
       "evidence": "Exact Zillow page identifies 1621 Vista Del Mar Ave as a 2-bedroom, 2-bath, 1,200-square-foot single-family home and publishes a $1,058,700 Zestimate. Not an asking or sale price."
+    },
+    {
+      "placeId": 858,
+      "url": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+      "address": "800 South Plymouth Boulevard",
+      "amount": 3772200,
+      "currency": "USD",
+      "kind": "zestimate",
+      "checkedOn": "2026-11-22",
+      "sourceUrl": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
+      "evidence": "Zillow identifies 800 S Plymouth Blvd as parcel 5090028004, marks it off market and displays a $3,772,200 Zestimate. The $3,995,000 listing was removed on 12 November 2026; it is not used as a current asking price."
     }
   ],
   "audit": [
