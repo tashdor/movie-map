@@ -12,6 +12,8 @@ import {installPriceMarkers} from './price-markers';
 import {installDangerLayer,type DangerData} from './danger-layer';
 import {selectedTypes} from './location-layers.mjs';
 import MapLayers,{type MovieLayerControls} from './MapLayers';
+import AddressSearch,{type AddressMatch} from './AddressSearch';
+import {exploredCounty} from './geo.mjs';
 import {countyCamera} from './camera.mjs';
 import {markerSites} from './marker-sites.mjs';
 import {hoverPopover,markerPressAction} from './hover-popover.mjs';
@@ -88,6 +90,7 @@ function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,n
   const priceMarkers=useRef<ReturnType<typeof installPriceMarkers>|null>(null);
   const [ready,setReady]=useState(false),[error,setError]=useState(false),[locating,setLocating]=useState(false);
   const [zoomedOut,setZoomedOut]=useState(false);
+  const [searchCounty,setSearchCounty]=useState<unknown>(null),[searchedAddress,setSearchedAddress]=useState<AddressMatch|null>(null);
   const latest=useRef({places,selected,trackView,coverage,onView,onLocationError,onRoute,onSelect,onFilm});latest.current={places,selected,trackView,coverage,onView,onLocationError,onRoute,onSelect,onFilm};
   const syncView=useRef(()=>{}),baseLayers=useRef(new Map<string,'visible'|'none'>());
   syncView.current=()=>{const m=map.current;if(!m)return;const current=latest.current;for(const record of markers.current.values())if(record.chooser||record.label)alignMarker(m,record);if(current.trackView){const bounds=m.getBounds();current.onView(current.places.filter(p=>p.coordinates&&bounds.contains(p.coordinates)).map(p=>p.id));}};
@@ -127,7 +130,7 @@ function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,n
         try{
           const county=await fetch(`${import.meta.env.BASE_URL}la-county.geojson`).then(r=>{if(!r.ok)throw Error('la-county.geojson');return r.json();});
           if(map.current!==m)return;
-          countyData=county;updateZoomLimit();
+          countyData=county;setSearchCounty(exploredCounty(county,latest.current.coverage));updateZoomLimit();
           disposeFog=installCountyFog(m,county,latest.current.coverage);
         }catch{if(map.current===m)latest.current.onLocationError('County boundary unavailable');}
         if(map.current===m){dangerLayer.current=installDangerLayer(m);priceMarkers.current=installPriceMarkers(m,id=>latest.current.onSelect(id));references.current=installReferenceLayers(m,{baseUrl:import.meta.env.BASE_URL,onError:message=>latest.current.onLocationError(message)});setReady(true);}
@@ -238,6 +241,18 @@ function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,n
     if(selected.placement?.viewport)m.fitBounds(selected.placement.viewport,{padding:65,duration:450});else if(selected.coordinates)m.flyTo({center:selected.coordinates,zoom:Math.max(m.getZoom(),13),duration:450,essential:false});else m.flyTo({...CITY,duration:450});
   },[selected?.id,revealLocation,ready]);
   useEffect(()=>{
+    const m=map.current;if(!ready||!m||!searchedAddress)return;
+    const element=document.createElement('div');element.className='address-pin';
+    const target=document.createElement('span');target.className='address-pin-target';target.setAttribute('aria-hidden','true');
+    const card=document.createElement('div');card.className='address-pin-label';
+    const label=document.createElement('span');label.textContent=searchedAddress.label;
+    const clear=document.createElement('button');clear.type='button';clear.textContent='×';clear.setAttribute('aria-label','Clear searched address');clear.addEventListener('click',()=>setSearchedAddress(null));
+    card.append(label,clear);element.append(target,card);
+    const marker=new maplibregl.Marker({element,anchor:'center',offset:[0,0],subpixelPositioning:true}).setLngLat(searchedAddress.coordinates).addTo(m);
+    m.flyTo({center:searchedAddress.coordinates,zoom:searchedAddress.zoom,padding:ZERO_PADDING,duration:650});
+    return()=>{marker.remove();};
+  },[searchedAddress,ready]);
+  useEffect(()=>{
     const m=map.current;if(!ready||!m)return;
     routeMarkers.current.forEach(x=>x.remove());routeMarkers.current=[];
     if(m.getLayer('journey-lines'))m.removeLayer('journey-lines');if(m.getLayer('journey-casing'))m.removeLayer('journey-casing');if(m.getSource('journeys'))m.removeSource('journeys');
@@ -255,7 +270,7 @@ function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,n
     return()=>{routeMarkers.current.forEach(x=>x.remove());};
   },[journey?.id,journeys,routeMode,selected?.id,ready,onStop,onRoute]);
   return <div className={`map-shell ${basemap==='satellite'?'satellite-view':''}`}><div ref={container} className="map-canvas" aria-label="Map of Los Angeles"/>{!ready&&<div className="map-loading">{error?'Map unavailable':'Loading…'}</div>}
-    <div className="basemap-switch" role="group" aria-label="Map view">{(['map','satellite'] as const).map(view=><button key={view} aria-pressed={basemap===view} onClick={()=>onBasemap(view)}>{view==='map'?'Map':'Satellite'}</button>)}</div>
+    <div className="map-top-controls"><div className="basemap-switch" role="group" aria-label="Map view">{(['map','satellite'] as const).map(view=><button key={view} aria-pressed={basemap===view} onClick={()=>onBasemap(view)}>{view==='map'?'Map':'Satellite'}</button>)}</div><AddressSearch county={searchCounty} disabled={!ready||!searchCounty} onChoose={setSearchedAddress}/></div>
     <MapLayers danger={danger} prices={prices} menuRef={layerMenu} category={category} laOnly={laOnly} showSpoilers={showSpoilers} onCategory={onCategory} onLaOnly={onLaOnly} onSpoilers={onSpoilers} neighborhoods={neighborhoods} landmarks={landmarks} onOverlay={onOverlay}/>
     {danger&&<div className="danger-legend" role="img" aria-label="Known death concentration, amber for low to dark red for high"><span>Death hotspots</span><div className="danger-gradient"/><div className="danger-scale"><span>Low</span><span>High</span></div></div>}
     {selected&&!selected.coordinates&&<div className="unlocated-card" style={{'--film-color':filmColor(selected.appearances[0].title)} as React.CSSProperties}><div className="marker-film-tabs">{[...new Set(selected.appearances.map(a=>a.title))].map(t=><button key={t} style={{'--film-color':filmColor(t)} as React.CSSProperties} onClick={()=>onFilm(t)}>{filmTitle(t)}</button>)}</div><strong><RedactedText text={selected.name}/></strong><span><RedactedText text={selected.placement?.address||'Los Angeles'}/></span></div>}
