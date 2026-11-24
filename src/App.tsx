@@ -1,7 +1,8 @@
 import {useCallback,useEffect,useMemo,useRef,useState} from 'react';
-import {ArrowLeft,ArrowRight,Check,ChevronDown,ChevronLeft,ChevronRight,ExternalLink,MapPin,Route,Search,Share2,SlidersHorizontal,Users,X} from 'lucide-react';
+import {ArrowLeft,ArrowRight,Check,ChevronDown,ExternalLink,MapPin,Route,Search,Share2,SlidersHorizontal,Users,X} from 'lucide-react';
 import AtlasMap from './AtlasMap';
 import Timeline from './Timeline';
+import Pictures,{photoUrl} from './Pictures';
 import {deathHeatmapData} from './danger-layer';
 import {formatPropertyPrice,priceDescription} from './property-prices.mjs';
 import raw from './data/atlas.json';
@@ -13,25 +14,14 @@ import {filmTitle,imdbUrl} from './films.mjs';
 import {locationSvg} from './icons';
 import spoilerAudit from '../research/spoiler-audit.json';
 import {REDACTED,accessibleText,isRedacted,presentPlace,presentEntries,presentJourney,redactText,sourceIsRedacted,placeSpoilerPhrases,journeySpoilerPhrases} from './spoilers.mjs';
-import {RedactedText,RedactedPhoto} from './RedactedText';
-import type {AtlasData,AtlasState,Photo,PhotoPair,Place,Journey,TimeFilter} from './types';
+import {RedactedText} from './RedactedText';
+import type {AtlasData,AtlasState,Photo,Place,Journey,TimeFilter} from './types';
 const data=raw as unknown as AtlasData;
 const {readState,stateHash}=createAtlasLinks(data,linkSlugs);
 const coverage=data.places.flatMap(p=>p.coordinates?[p.coordinates]:[]);
-const photoUrl=(p:Photo)=>`${import.meta.env.BASE_URL}${p.src.replace(/^\/?(?:public\/)?/,'')}`;
 const ink=(title:string)=>({'--film-color':filmColor(title)} as React.CSSProperties);
 function ImdbLink({title}:{title:string}){const href=imdbUrl(title);return href?<a className="imdb-link" href={href} aria-label={`IMDb: ${filmTitle(title)}`} target="_blank" rel="noreferrer">IMDb<ExternalLink size={11}/></a>:null;}
 function Glyph({type}:{type:string}){return <span className="inline-glyph" dangerouslySetInnerHTML={{__html:locationSvg(type)}}/>;}
-function Picture({photos,kind,name,onOpen}:{photos:Photo[];kind:'screen'|'place';name:string;onOpen:(p:Photo)=>void}){
-  const [index,setIndex]=useState(0);
-  const p=photos[index]||photos[0];
-  if(!p)return null;
-  return <figure>{p.redacted?<RedactedPhoto/>:<button aria-label={`Enlarge ${kind==='screen'?'screen image':'filming-site photo'} of ${accessibleText(name)}`} onClick={()=>onOpen(p)}><img className={kind==='screen'?'screen-photo':undefined} src={photoUrl(p)} alt={accessibleText(p.alt||(kind==='screen'?`${name} on screen`:`Filming site for ${name}`))} loading="lazy"/></button>}<figcaption><RedactedText text={kind==='screen'?(p.title?filmTitle(p.title):'On screen'):(p.caption||'Filming site')}/>{p.date&&<span>{p.date}</span>}{photos.length>1&&<span className="photo-pagination"><button aria-label="Previous movie image" onClick={()=>setIndex((index+photos.length-1)%photos.length)}><ChevronLeft size={12}/></button><span aria-live="polite">{index+1} / {photos.length}</span><button aria-label="Next movie image" onClick={()=>setIndex((index+1)%photos.length)}><ChevronRight size={12}/></button></span>}</figcaption></figure>;
-}
-function Pictures({media,name,onOpen}:{media?:PhotoPair;name:string;onOpen:(p:Photo)=>void}){
-  if(!media)return null;
-  return <div className="photo-pair">{(['screen','place'] as const).map(kind=>{const p=media[kind];if(!p)return null;const photos=kind==='screen'?[p,...(media.screenGallery||[])]:[p];return <Picture key={`${kind}:${p.title}:${p.src}`} photos={photos.every(photo=>photo.redacted)?[p]:photos} kind={kind} name={name} onOpen={onOpen}/>;})}</div>;
-}
 export default function App(){
   const [state,setState]=useState<AtlasState>(()=>readState(location.hash) as AtlasState);
   const [showSpoilers,setShowSpoilers]=useState(()=>{try{return localStorage.getItem('atlas-spoilers')==='shown';}catch{return false;}});
@@ -99,7 +89,7 @@ export default function App(){
         {noResults&&<div className="empty-state">No matches</div>}
       </>}
       </div><button className="mobile-map-return" onClick={()=>setMobileOpen(false)}>Map<MapPin size={15}/></button>
-    </aside><main className={`map-and-time${timelineHidden?' timeline-hidden':''}`}><div className="map-region"><AtlasMap danger={state.danger} dangerData={dangerData} prices={state.prices} category={state.category} laOnly={state.laOnly} showSpoilers={showSpoilers} onCategory={setCategory} onLaOnly={setLaOnly} onSpoilers={setShowSpoilers} neighborhoods={state.neighborhoods} landmarks={state.landmarks} onOverlay={setOverlay} basemap={state.basemap} onBasemap={setBasemap} places={mapPlaces} selected={selected} journey={journey} journeys={journeys} routeMode={state.tab==='journeys'} film={state.film} coverage={coverage} revealLocation={revealLocation} resetView={mapReset} onSelect={select} onRoute={selectRoute} onStop={selectStop} onFilm={selectFilm} trackView={nearbyOnly} onView={onView} onLocationError={notify}/><div className="mobile-map-actions"><button className="mobile-directory-toggle" onClick={()=>setMobileOpen(true)}><Search size={17}/>Places</button>{hasFilters&&<button className="mobile-clear-filters" onClick={()=>reset(false)}>Show all</button>}<button className="mobile-timeline-toggle" aria-label={timelineHidden?'Show timeline':'Hide timeline'} aria-expanded={!timelineHidden} aria-controls="story-timeline" onClick={()=>setTimelineHidden(hidden=>!hidden)}>Timeline<ChevronDown size={15}/></button></div></div><Timeline time={state.time} onChange={setTime} collapsed={timelineHidden}/></main></div>
+    </aside><main className={`map-and-time${timelineHidden?' timeline-hidden':''}`}><div className="map-region"><AtlasMap danger={state.danger} dangerData={dangerData} prices={state.prices} category={state.category} laOnly={state.laOnly} showSpoilers={showSpoilers} onCategory={setCategory} onLaOnly={setLaOnly} onSpoilers={setShowSpoilers} neighborhoods={state.neighborhoods} landmarks={state.landmarks} onOverlay={setOverlay} basemap={state.basemap} onBasemap={setBasemap} places={mapPlaces} selected={selected} journey={journey} journeys={journeys} routeMode={state.tab==='journeys'} film={state.film} coverage={coverage} revealLocation={revealLocation} resetView={mapReset} onSelect={select} onRoute={selectRoute} onStop={selectStop} onFilm={selectFilm} trackView={nearbyOnly} onView={onView} onLocationError={notify} onPhoto={setPhoto} onPerson={selectPerson}/><div className="mobile-map-actions"><button className="mobile-directory-toggle" onClick={()=>setMobileOpen(true)}><Search size={17}/>Places</button>{hasFilters&&<button className="mobile-clear-filters" onClick={()=>reset(false)}>Show all</button>}<button className="mobile-timeline-toggle" aria-label={timelineHidden?'Show timeline':'Hide timeline'} aria-expanded={!timelineHidden} aria-controls="story-timeline" onClick={()=>setTimelineHidden(hidden=>!hidden)}>Timeline<ChevronDown size={15}/></button></div></div><Timeline time={state.time} onChange={setTime} collapsed={timelineHidden}/></main></div>
     {toast&&<div className="toast" role="status"><Check size={14}/>{toast}</div>}
     <dialog className="photo-dialog" ref={photoDialog} aria-label="Location photo" onClose={()=>setPhoto(null)} onClick={e=>{if(e.target===photoDialog.current)setPhoto(null);}}><button className="photo-close" aria-label="Close photo" onClick={()=>setPhoto(null)}><X size={22}/></button>{photo&&<><img src={photoUrl(photo)} alt={accessibleText(photo.alt||photo.note||'Location photograph')}/>{citation(photo.credit+(photo.date?' · '+photo.date:''),photo.sourceUrl,photo.redacted)}</>}</dialog>
   </div>;

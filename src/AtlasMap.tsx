@@ -13,6 +13,7 @@ import {installDangerLayer,type DangerData} from './danger-layer';
 import {selectedTypes} from './location-layers.mjs';
 import MapLayers,{type MovieLayerControls} from './MapLayers';
 import AddressSearch,{type AddressMatch} from './AddressSearch';
+import MapPlacePopup from './MapPlacePopup';
 import {exploredCounty} from './geo.mjs';
 import {countyCamera} from './camera.mjs';
 import {markerSites} from './marker-sites.mjs';
@@ -20,11 +21,11 @@ import {hoverPopover,markerPressAction} from './hover-popover.mjs';
 import {storySettingLabel,journeyStopGroups} from './logic.mjs';
 import {accessibleText} from './spoilers.mjs';
 import {appendRedactedText,RedactedText} from './RedactedText';
-import type {Place,Journey} from './types';
+import type {Photo,Place,Journey} from './types';
 maplibregl.setWorkerUrl(workerUrl);
 const ZERO_PADDING={top:0,bottom:0,left:0,right:0};
 const CITY={center:[-118.325,34.055] as [number,number],zoom:10.55};
-type Props=MovieLayerControls&{neighborhoods:boolean;landmarks:boolean;prices:boolean;danger:boolean;dangerData:DangerData|null;onOverlay:(layer:ReferenceLayer|'prices'|'danger',enabled:boolean)=>void;basemap:'map'|'satellite';onBasemap:(view:'map'|'satellite')=>void;places:Place[];selected:Place|null;journey:Journey|null;journeys:Journey[];routeMode:boolean;film:string;resetView:number;revealLocation:number;trackView:boolean;coverage:[number,number][];onSelect:(id:number)=>void;onRoute:(id:number)=>void;onStop:(id:number,route:number)=>void;onFilm:(title:string)=>void;onView:(ids:number[])=>void;onLocationError:(text:string)=>void};
+type Props=MovieLayerControls&{neighborhoods:boolean;landmarks:boolean;prices:boolean;danger:boolean;dangerData:DangerData|null;onOverlay:(layer:ReferenceLayer|'prices'|'danger',enabled:boolean)=>void;basemap:'map'|'satellite';onBasemap:(view:'map'|'satellite')=>void;places:Place[];selected:Place|null;journey:Journey|null;journeys:Journey[];routeMode:boolean;film:string;resetView:number;revealLocation:number;trackView:boolean;coverage:[number,number][];onSelect:(id:number)=>void;onRoute:(id:number)=>void;onStop:(id:number,route:number)=>void;onFilm:(title:string)=>void;onView:(ids:number[])=>void;onLocationError:(text:string)=>void;onPhoto:(photo:Photo)=>void;onPerson:(name:string)=>void};
 type MarkerRecord={marker:maplibregl.Marker;element:HTMLDivElement;place:Place;signature:string;label?:HTMLDivElement;members:Place[];badge?:HTMLButtonElement;chooser?:HTMLDivElement;chooserPinned?:boolean;tapPreview?:boolean;hover?:ReturnType<typeof hoverPopover>};
 function closeSite(record:MarkerRecord){if(!record.chooser)return;record.chooser.remove();record.chooser=undefined;record.chooserPinned=false;record.element.classList.remove('site-open');record.badge?.setAttribute('aria-expanded','false');if(record.label)record.label.hidden=false;}
 function dismissHover(record:MarkerRecord){
@@ -83,15 +84,17 @@ function alignMarker(map:maplibregl.Map,record:MarkerRecord){
   }
 }
 function tooltip(name:string,titles:string[],setting?:Place['storySetting']){const box=document.createElement('div');box.className='marker-tooltip';box.setAttribute('role','tooltip');const movie=document.createElement('span');movie.textContent=titles.map(filmTitle).join(' / ');const title=document.createElement('strong');appendRedactedText(title,name);box.append(movie,title);if(setting?.canonicalLA===false){const tag=document.createElement('small');tag.className='marker-setting';tag.textContent=storySettingLabel(setting,true);box.append(tag);}return box;}
-function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,neighborhoods,landmarks,prices,danger,dangerData,onOverlay,basemap,onBasemap,places,selected,journey,journeys,routeMode,film,resetView,revealLocation,trackView,coverage,onSelect,onRoute,onStop,onFilm,onView,onLocationError}:Props){
+function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,neighborhoods,landmarks,prices,danger,dangerData,onOverlay,basemap,onBasemap,places,selected,journey,journeys,routeMode,film,resetView,revealLocation,trackView,coverage,onSelect,onRoute,onStop,onFilm,onView,onLocationError,onPhoto,onPerson}:Props){
   const container=useRef<HTMLDivElement>(null),map=useRef<maplibregl.Map|null>(null),markers=useRef(new Map<number,MarkerRecord>()),routeMarkers=useRef<maplibregl.Marker[]>([]),gps=useRef<maplibregl.GeolocateControl|null>(null),northNeedle=useRef<HTMLSpanElement>(null);
   const references=useRef<ReturnType<typeof installReferenceLayers>|null>(null),layerMenu=useRef<HTMLDetailsElement>(null);
   const dangerLayer=useRef<ReturnType<typeof installDangerLayer>|null>(null);
   const priceMarkers=useRef<ReturnType<typeof installPriceMarkers>|null>(null);
   const [ready,setReady]=useState(false),[error,setError]=useState(false),[locating,setLocating]=useState(false);
-  const [zoomedOut,setZoomedOut]=useState(false);
+  const [zoomedOut,setZoomedOut]=useState(false),[detailId,setDetailId]=useState<number|null>(null);
+  const selectOnMap=(id:number)=>{setDetailId(window.matchMedia('(min-width:761px)').matches?id:null);onSelect(id);};
+  useEffect(()=>{setDetailId(id=>selected?.id===id?id:null);},[selected?.id]);
   const [searchCounty,setSearchCounty]=useState<unknown>(null),[searchedAddress,setSearchedAddress]=useState<AddressMatch|null>(null);
-  const latest=useRef({places,selected,trackView,coverage,onView,onLocationError,onRoute,onSelect,onFilm});latest.current={places,selected,trackView,coverage,onView,onLocationError,onRoute,onSelect,onFilm};
+  const latest=useRef({places,selected,trackView,coverage,onView,onLocationError,onRoute,onSelect,onFilm});latest.current={places,selected,trackView,coverage,onView,onLocationError,onRoute,onSelect:selectOnMap,onFilm};
   const syncView=useRef(()=>{}),baseLayers=useRef(new Map<string,'visible'|'none'>());
   syncView.current=()=>{const m=map.current;if(!m)return;const current=latest.current;for(const record of markers.current.values())if(record.chooser||record.label)alignMarker(m,record);if(current.trackView){const bounds=m.getBounds();current.onView(current.places.filter(p=>p.coordinates&&bounds.contains(p.coordinates)).map(p=>p.id));}};
   useEffect(()=>{
@@ -263,13 +266,14 @@ function AtlasMap({category,laOnly,showSpoilers,onCategory,onLaOnly,onSpoilers,n
     const bounds=new maplibregl.LngLatBounds();
     for(const j of routes)journeyStopGroups(j).forEach(s=>{
       const outer=document.createElement('div');outer.className='route-stop-marker'+(s.numbers.length>1?' repeated-stop':'');outer.style.setProperty('--film-color',j.color||filmColor(j.title));
-      const button=document.createElement('button');button.className='route-marker'+(s.numbers.length>1?' repeated-stop':'');button.textContent=s.numbers.join('·');button.setAttribute('aria-label',`${accessibleText(s.name)} · Stops ${s.numbers.join(', ')} · ${filmTitle(j.title)}`);button.addEventListener('click',()=>s.placeId?onStop(s.placeId,j.id):onRoute(j.id));outer.append(button,tooltip(s.name,[j.title]));
+      const button=document.createElement('button');button.className='route-marker'+(s.numbers.length>1?' repeated-stop':'');button.textContent=s.numbers.join('·');button.setAttribute('aria-label',`${accessibleText(s.name)} · Stops ${s.numbers.join(', ')} · ${filmTitle(j.title)}`);button.addEventListener('click',()=>{if(s.placeId){setDetailId(window.matchMedia('(min-width:761px)').matches?s.placeId:null);onStop(s.placeId,j.id);}else onRoute(j.id);});outer.append(button,tooltip(s.name,[j.title]));
       routeMarkers.current.push(new maplibregl.Marker({element:outer,anchor:'center',offset:[0,0],subpixelPositioning:true}).setLngLat(s.coordinates).addTo(m));bounds.extend(s.coordinates);
     });
     if(!selected)m.fitBounds(bounds,{padding:75,maxZoom:14,duration:450});
     return()=>{routeMarkers.current.forEach(x=>x.remove());};
   },[journey?.id,journeys,routeMode,selected?.id,ready,onStop,onRoute]);
   return <div className={`map-shell ${basemap==='satellite'?'satellite-view':''}`}><div ref={container} className="map-canvas" aria-label="Map of Los Angeles"/>{!ready&&<div className="map-loading">{error?'Map unavailable':'Loading…'}</div>}
+    {ready&&selected?.coordinates&&detailId===selected.id&&<MapPlacePopup map={map.current} place={selected} onClose={()=>setDetailId(null)} onFilm={onFilm} onPerson={onPerson} onPhoto={onPhoto}/>}
     <div className="map-top-controls"><div className="basemap-switch" role="group" aria-label="Map view">{(['map','satellite'] as const).map(view=><button key={view} aria-pressed={basemap===view} onClick={()=>onBasemap(view)}>{view==='map'?'Map':'Satellite'}</button>)}</div><AddressSearch county={searchCounty} disabled={!ready||!searchCounty} onChoose={setSearchedAddress}/></div>
     <MapLayers danger={danger} prices={prices} menuRef={layerMenu} category={category} laOnly={laOnly} showSpoilers={showSpoilers} onCategory={onCategory} onLaOnly={onLaOnly} onSpoilers={onSpoilers} neighborhoods={neighborhoods} landmarks={landmarks} onOverlay={onOverlay}/>
     {danger&&<div className="danger-legend" role="img" aria-label="Known death concentration, amber for low to dark red for high"><span>Death hotspots</span><div className="danger-gradient"/><div className="danger-scale"><span>Low</span><span>High</span></div></div>}
