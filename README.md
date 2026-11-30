@@ -108,6 +108,8 @@ The timeline provides every decade from the 1930s through the 2020s alongside Al
 
 ## Verify and publish
 
+`research/cliff-booth-locations.json` adds seven entries for The Further Mis-Adventures of Cliff Booth (2026), dated explicitly to 1977: the New Beverly, Lucy’s, Beach Bum Bill’s, Disco 9000, Big Kahuna Burger, Shakey’s, and Cliff and Gus’s apartment. Six have map pins. The New Beverly uses its Beverly Boulevard story address, with Highland Theatre and Gardena Cinema retained as separate production sites. Unverified restaurant/club addresses remain labeled filming proxies. The apartment is unlocated in Marina del Rey, with a neighborhood viewport and the Long Beach filming complex listed separately. Five entries have inspected Netflix film stills; all seven have credited site photos. Disco 9000 and Big Kahuna retain explicit film-image gaps. Production-only soundstages, unidentified scenes and out-of-county filming sites are excluded. Browser checks cover the movie/year/IMDb panel, all seven directory entries and six pins, the New Beverly photo card and enlargement, separate Maps links, the apartment’s unknown address and 1977/1976 timeline inclusion. Automated checks also preserve Cliff’s separate 1969 appearances and readable shared links.
+
 ```sh
 node scripts/prepare-data.mjs
 npm run check:affected

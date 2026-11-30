@@ -542,6 +542,12 @@
       "imdbId": "tt0131325",
       "type": "movie",
       "sourceUrl": "https://www.imdb.com/title/tt0131325/"
+    },
+    "The Further Mis-Adventures of Cliff Booth": {
+      "imdbId": "tt36408401",
+      "year": 2026,
+      "type": "movie",
+      "sourceUrl": "https://www.imdb.com/title/tt36408401/"
     }
   }
 }

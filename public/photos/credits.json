@@ -11093,5 +11093,156 @@
       "imageUrl": "https://www.discoverlosangeles.com/sites/default/files/styles/max_1920x1920_kraken/public/business/hollywood-forever-cemetery/w_1920-crm-la-hollywood-forever-cemetery-b537c6d95056a36_b537c85f-5056-a36f-23ae9c61acd33e7e.jpg.webp?itok=vSDCCCnj&width=1600&height=686&fit=crop&quality=78&auto=webp",
       "dateStatus": "Capture date not supplied by source; source checked 22 November 2026."
     }
+  },
+  "865": {
+    "screen": {
+      "src": "photos/cliff-newbev-screen.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/19d9a65/2147483647/strip/true/crop/3862x2574+1423+0/resize/2000x1333!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F7a%2Fff%2Fe1e1a7e4470f948967a22b83c64b%2Fthe-further-mis-adventures-of-cliff-booth-r1-rec709-2p4gamma-6188x3240-20260818-0100758-r3.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+      "alt": "Cliff at the New Beverly Cinema doorway.",
+      "width": 1200,
+      "height": 800,
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "note": "Netflix film still published with the location report.",
+      "spoiler": false
+    },
+    "place": {
+      "src": "photos/cliff-newbev-place.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/f4b6364/2147483647/strip/true/crop/6010x4007+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F8d%2Fbe%2F0ddcaf6348b49f96e007cf4cd48b%2F1374568-et-movie-theater-guide-highland-amc-citywalk-mdb-005.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "Michael Blackshire / Los Angeles Times",
+      "alt": "An old-fashioned movie theater marquee that reads \"Highland\" and displays showtimes for various titles",
+      "width": 1200,
+      "height": 800,
+      "caption": "Highland Theatre · exterior filming site",
+      "note": "Comparison-site photograph; capture date not supplied. Source checked 29 November 2026."
+    }
+  },
+  "866": {
+    "screen": {
+      "src": "photos/cliff-lucy-screen.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/be311da/2147483647/strip/true/crop/3861x2574+380+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F13%2Fa8%2Faaef4d2240e89d85428063f0395b%2Fufp25-r8-rec709-2p4gamma-6188x3240-20260901-0708473rv2.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+      "alt": "Cliff arrives at Lucy’s El Adobe Cafe.",
+      "width": 1200,
+      "height": 800,
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "note": "Netflix film still published with the location report.",
+      "spoiler": false
+    },
+    "place": {
+      "src": "photos/cliff-lucy-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.32168625793099%2C34.082916032729%2C-118.320386257931%2C34.083816032729004&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.32168625793099%2C34.082916032729%2C-118.320386257931%2C34.083816032729004&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "alt": "Aerial photograph of the 5536 Melrose Avenue, Los Angeles, CA 90038 filming site",
+      "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+      "width": 900,
+      "height": 600
+    }
+  },
+  "867": {
+    "screen": {
+      "src": "photos/cliff-beachbum-screen.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/a1060ba/2147483647/strip/true/crop/3861x2574+562+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3a%2F1a%2F657556444728bc73db6416d51cb5%2Fthe-further-mis-adventures-of-cliff-booth-r2-rec709-2p4gamma-6188x3240-20260818-0191897-r1.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+      "alt": "Cliff behind the bar at Beach Bum Bill’s.",
+      "width": 1200,
+      "height": 800,
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "note": "Netflix film still published with the location report.",
+      "spoiler": false
+    },
+    "place": {
+      "src": "photos/cliff-warehouse-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.44514691401999%2C33.982512902627%2C-118.44384691402%2C33.983412902627&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.44514691401999%2C33.982512902627%2C-118.44384691402%2C33.983412902627&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "alt": "Aerial photograph of the 4499 Admiralty Way, Marina del Rey, CA 90292 filming site",
+      "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+      "width": 900,
+      "height": 600
+    }
+  },
+  "868": {
+    "place": {
+      "src": "photos/cliff-disco-place.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/f62f121/2147483647/strip/true/crop/5616x3744+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F60%2F6b%2F8847e0d4406e84839637c9a39b1e%2Favalon-hollywood-1867095-et-0510-avalon-anniversary2-5-brv.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "Brian van der Brug / Los Angeles Times",
+      "alt": "Patrons dance in a nightclub.",
+      "width": 1200,
+      "height": 800,
+      "caption": "Avalon Hollywood · filming site",
+      "note": "Comparison-site photograph; capture date not supplied. Source checked 29 November 2026."
+    }
+  },
+  "869": {
+    "place": {
+      "src": "photos/cliff-kahuna-place.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/4bec4b2/2147483647/strip/true/crop/5184x3456+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F75%2F6d%2F87683b4e4ac38ebb576b1d555f98%2Ffo-best-classic-diners-la-chili-johns-06.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "Stephanie Breijo / Los Angeles Times",
+      "alt": "Chili John's exterior.",
+      "width": 1200,
+      "height": 800,
+      "caption": "Chili John’s · filming site",
+      "note": "Comparison-site photograph; capture date not supplied. Source checked 29 November 2026."
+    }
+  },
+  "870": {
+    "screen": {
+      "src": "photos/cliff-shakeys-screen.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/3186d4f/2147483647/strip/true/crop/3861x2574+1387+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F69%2F30%2F31c1019c43c6b6321c1b59edafc3%2Fufp25-r7-rec709-2p4gamma-6188x3240-20260831-0616962-r6-1.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+      "alt": "Cliff and Karen at Shakey’s Pizza Parlor.",
+      "width": 1200,
+      "height": 800,
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "note": "Netflix film still published with the location report.",
+      "spoiler": false
+    },
+    "place": {
+      "src": "photos/cliff-pizza-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.16103174468999%2C33.832585255705%2C-118.15973174469%2C33.833485255705&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.16103174468999%2C33.832585255705%2C-118.15973174469%2C33.833485255705&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "alt": "Aerial photograph of the 4115 Paramount Boulevard, Lakewood, CA 90712 filming site",
+      "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+      "width": 900,
+      "height": 600
+    }
+  },
+  "871": {
+    "screen": {
+      "src": "photos/cliff-home-screen.jpg",
+      "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/7201134/2147483647/strip/true/crop/3861x2574+1525+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F0e%2Fe3%2Fb248e4314a529386818aeab06b1b%2Fufp25-r2-rec709-2p4gamma-6188x3240-20260818-0179965r2.jpg",
+      "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+      "alt": "Cliff parks beside the waterfront apartment filming location.",
+      "width": 1200,
+      "height": 800,
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "note": "Netflix film still published with the location report.",
+      "spoiler": false
+    },
+    "place": {
+      "src": "photos/cliff-pacifica-place.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.11725298058599%2C33.759173991214%2C-118.115952980586%2C33.760073991214&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.11725298058599%2C33.759173991214%2C-118.115952980586%2C33.760073991214&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Filming site · aerial",
+      "alt": "Aerial photograph of the 6201 Marina Pacifica Drive South, Long Beach, CA 90803 filming site",
+      "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+      "width": 900,
+      "height": 600
+    }
   }
 }

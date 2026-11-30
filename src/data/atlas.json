@@ -54784,6 +54784,706 @@
         }
       },
       "mapsQuery": "6000 Santa Monica Boulevard, Los Angeles, CA 90038"
+    },
+    {
+      "id": 865,
+      "name": "New Beverly Cinema",
+      "short": "New Beverly Cinema",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "address": "5604 North Figueroa Street, Los Angeles, CA 90042",
+      "area": "Fairfax",
+      "coordinates": [
+        -118.345740324979,
+        34.076432354784
+      ],
+      "productionCoordinates": [
+        -118.193677178674,
+        34.108990600383
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "canonical-address",
+        "address": "7165 Beverly Boulevard, Los Angeles, CA 90036",
+        "precision": "PointAddress",
+        "reason": "Named story venue; exterior and auditorium filmed at different theaters.",
+        "sourceIds": [
+          "cliff_locations",
+          "cliff_geo_newbev",
+          "cliff_newbev_address"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles County, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Cliff Booth"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "release_year": 2026,
+          "medium": "film",
+          "story_role": "Cliff’s projectionist job",
+          "filming_component": "Highland Theatre exterior / Gardena Cinema auditorium",
+          "source_ids": [
+            "cliff_locations"
+          ],
+          "story_time": {
+            "year": 1977,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "Netflix’s official synopsis explicitly sets the film in 1977.",
+            "source_ids": [
+              "cliff_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Cliff Booth",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "work"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "screen": {
+          "src": "photos/cliff-newbev-screen.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/19d9a65/2147483647/strip/true/crop/3862x2574+1423+0/resize/2000x1333!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F7a%2Fff%2Fe1e1a7e4470f948967a22b83c64b%2Fthe-further-mis-adventures-of-cliff-booth-r1-rec709-2p4gamma-6188x3240-20260818-0100758-r3.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+          "alt": "Cliff at the New Beverly Cinema doorway.",
+          "width": 1200,
+          "height": 800,
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "note": "Netflix film still published with the location report.",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/cliff-newbev-place.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/f4b6364/2147483647/strip/true/crop/6010x4007+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F8d%2Fbe%2F0ddcaf6348b49f96e007cf4cd48b%2F1374568-et-movie-theater-guide-highland-amc-citywalk-mdb-005.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "Michael Blackshire / Los Angeles Times",
+          "alt": "An old-fashioned movie theater marquee that reads \"Highland\" and displays showtimes for various titles",
+          "width": 1200,
+          "height": 800,
+          "caption": "Highland Theatre · exterior filming site",
+          "note": "Comparison-site photograph; capture date not supplied. Source checked 29 November 2026."
+        }
+      },
+      "productionSites": [
+        {
+          "label": "Exterior and lobby filming site",
+          "component": "Highland Theatre",
+          "address": "5604 North Figueroa Street, Los Angeles, CA 90042",
+          "coordinates": [
+            -118.193677178674,
+            34.108990600383
+          ]
+        },
+        {
+          "label": "Auditorium filming site",
+          "component": "Gardena Cinema",
+          "address": "14948 Crenshaw Boulevard, Gardena, CA 90249",
+          "coordinates": [
+            -118.326084594394,
+            33.895982803728
+          ]
+        }
+      ]
+    },
+    {
+      "id": 866,
+      "name": "Lucy’s El Adobe Cafe",
+      "short": "Lucy’s El Adobe Cafe",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "address": "5536 Melrose Avenue, Los Angeles, CA 90038",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.321036257931,
+        34.083366032729
+      ],
+      "productionCoordinates": [
+        -118.321036257931,
+        34.083366032729
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "screen",
+        "address": "5536 Melrose Avenue, Los Angeles, CA 90038",
+        "precision": "PointAddress",
+        "reason": "Restaurant exterior filmed at the named venue; interior rebuilt on a stage.",
+        "sourceIds": [
+          "cliff_locations",
+          "cliff_geo_lucy"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles County, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Cliff Booth"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "release_year": 2026,
+          "medium": "film",
+          "story_role": "Cliff’s bartending job",
+          "filming_component": "Lucy’s El Adobe Cafe exterior",
+          "source_ids": [
+            "cliff_locations"
+          ],
+          "story_time": {
+            "year": 1977,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "Netflix’s official synopsis explicitly sets the film in 1977.",
+            "source_ids": [
+              "cliff_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Cliff Booth",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "work"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "screen": {
+          "src": "photos/cliff-lucy-screen.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/be311da/2147483647/strip/true/crop/3861x2574+380+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F13%2Fa8%2Faaef4d2240e89d85428063f0395b%2Fufp25-r8-rec709-2p4gamma-6188x3240-20260901-0708473rv2.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+          "alt": "Cliff arrives at Lucy’s El Adobe Cafe.",
+          "width": 1200,
+          "height": 800,
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "note": "Netflix film still published with the location report.",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/cliff-lucy-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.32168625793099%2C34.082916032729%2C-118.320386257931%2C34.083816032729004&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.32168625793099%2C34.082916032729%2C-118.320386257931%2C34.083816032729004&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "alt": "Aerial photograph of the 5536 Melrose Avenue, Los Angeles, CA 90038 filming site",
+          "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+          "width": 900,
+          "height": 600
+        }
+      }
+    },
+    {
+      "id": 867,
+      "name": "Beach Bum Bill’s",
+      "short": "Beach Bum Bill’s",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "address": "4499 Admiralty Way, Marina del Rey, CA 90292",
+      "area": "Marina del Rey",
+      "coordinates": [
+        -118.44449691402,
+        33.982962902627
+      ],
+      "productionCoordinates": [
+        -118.44449691402,
+        33.982962902627
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "filming-proxy",
+        "address": "Marina del Rey · The Warehouse filming site",
+        "precision": "PointAddress",
+        "reason": "The Warehouse plays the fictional bar; its street address is not independently established in the story.",
+        "sourceIds": [
+          "cliff_locations",
+          "cliff_geo_warehouse"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles County, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Cliff Booth"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "release_year": 2026,
+          "medium": "film",
+          "story_role": "Cliff tends the waterfront bar",
+          "filming_component": "The Warehouse Restaurant",
+          "source_ids": [
+            "cliff_locations"
+          ],
+          "story_time": {
+            "year": 1977,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "Netflix’s official synopsis explicitly sets the film in 1977.",
+            "source_ids": [
+              "cliff_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Cliff Booth",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "work"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "screen": {
+          "src": "photos/cliff-beachbum-screen.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/a1060ba/2147483647/strip/true/crop/3861x2574+562+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3a%2F1a%2F657556444728bc73db6416d51cb5%2Fthe-further-mis-adventures-of-cliff-booth-r2-rec709-2p4gamma-6188x3240-20260818-0191897-r1.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+          "alt": "Cliff behind the bar at Beach Bum Bill’s.",
+          "width": 1200,
+          "height": 800,
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "note": "Netflix film still published with the location report.",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/cliff-warehouse-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.44514691401999%2C33.982512902627%2C-118.44384691402%2C33.983412902627&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.44514691401999%2C33.982512902627%2C-118.44384691402%2C33.983412902627&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "alt": "Aerial photograph of the 4499 Admiralty Way, Marina del Rey, CA 90292 filming site",
+          "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+          "width": 900,
+          "height": 600
+        }
+      }
+    },
+    {
+      "id": 868,
+      "name": "Disco 9000 / Disco Kingpin set",
+      "short": "Disco 9000 / Disco Kingpin set",
+      "category": "work",
+      "categories": [
+        "work"
+      ],
+      "address": "1735 Vine Street, Los Angeles, CA 90028",
+      "area": "Hollywood",
+      "coordinates": [
+        -118.32696620297,
+        34.102724331479
+      ],
+      "productionCoordinates": [
+        -118.32696620297,
+        34.102724331479
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "filming-proxy",
+        "address": "Hollywood & Vine · Avalon filming site",
+        "precision": "PointAddress",
+        "reason": "Avalon plays the TV-movie disco set; no separate story street address is established.",
+        "sourceIds": [
+          "cliff_locations",
+          "cliff_geo_avalon"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles County, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Cliff Booth",
+        "Charlie Peters",
+        "Rodrick “Hot Rod” Harrison"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "release_year": 2026,
+          "medium": "film",
+          "story_role": "Charlie’s Disco Kingpin shoot",
+          "filming_component": "Avalon Hollywood",
+          "source_ids": [
+            "cliff_locations"
+          ],
+          "story_time": {
+            "year": 1977,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "Netflix’s official synopsis explicitly sets the film in 1977.",
+            "source_ids": [
+              "cliff_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Cliff Booth",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Charlie Peters",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Rodrick “Hot Rod” Harrison",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "work"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "place": {
+          "src": "photos/cliff-disco-place.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/f62f121/2147483647/strip/true/crop/5616x3744+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F60%2F6b%2F8847e0d4406e84839637c9a39b1e%2Favalon-hollywood-1867095-et-0510-avalon-anniversary2-5-brv.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "Brian van der Brug / Los Angeles Times",
+          "alt": "Patrons dance in a nightclub.",
+          "width": 1200,
+          "height": 800,
+          "caption": "Avalon Hollywood · filming site",
+          "note": "Comparison-site photograph; capture date not supplied. Source checked 29 November 2026."
+        }
+      }
+    },
+    {
+      "id": 869,
+      "name": "Big Kahuna Burger",
+      "short": "Big Kahuna Burger",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "2018 West Burbank Boulevard, Burbank, CA 91506",
+      "area": "Burbank",
+      "coordinates": [
+        -118.333650016381,
+        34.180029995823
+      ],
+      "productionCoordinates": [
+        -118.333650016381,
+        34.180029995823
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "filming-proxy",
+        "address": "L.A. County · Burbank filming proxy",
+        "precision": "PointAddress",
+        "reason": "Chili John’s plays the fictional chain; the story’s branch address is unconfirmed.",
+        "sourceIds": [
+          "cliff_locations",
+          "cliff_geo_chili"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles County, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Cliff Booth"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "release_year": 2026,
+          "medium": "film",
+          "story_role": "Cliff’s burger stop",
+          "filming_component": "Chili John’s",
+          "source_ids": [
+            "cliff_locations"
+          ],
+          "story_time": {
+            "year": 1977,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "Netflix’s official synopsis explicitly sets the film in 1977.",
+            "source_ids": [
+              "cliff_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Cliff Booth",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "place": {
+          "src": "photos/cliff-kahuna-place.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/4bec4b2/2147483647/strip/true/crop/5184x3456+0+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F75%2F6d%2F87683b4e4ac38ebb576b1d555f98%2Ffo-best-classic-diners-la-chili-johns-06.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "Stephanie Breijo / Los Angeles Times",
+          "alt": "Chili John's exterior.",
+          "width": 1200,
+          "height": 800,
+          "caption": "Chili John’s · filming site",
+          "note": "Comparison-site photograph; capture date not supplied. Source checked 29 November 2026."
+        }
+      }
+    },
+    {
+      "id": 870,
+      "name": "Shakey’s Pizza Parlor",
+      "short": "Shakey’s Pizza Parlor",
+      "category": "hangout",
+      "categories": [
+        "hangout"
+      ],
+      "address": "4115 Paramount Boulevard, Lakewood, CA 90712",
+      "area": "Lakewood",
+      "coordinates": [
+        -118.16038174469,
+        33.833035255705
+      ],
+      "productionCoordinates": [
+        -118.16038174469,
+        33.833035255705
+      ],
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "filming-proxy",
+        "address": "L.A. County · Lakewood filming proxy",
+        "precision": "PointAddress",
+        "reason": "Me-n-Ed’s plays Shakey’s; no exact story branch address is established.",
+        "sourceIds": [
+          "cliff_locations",
+          "cliff_geo_pizza"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles County, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Cliff Booth",
+        "Karen Crosby"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "release_year": 2026,
+          "medium": "film",
+          "story_role": "Cliff and Karen’s date",
+          "filming_component": "Me-n-Ed’s Pizza Parlor",
+          "source_ids": [
+            "cliff_locations"
+          ],
+          "story_time": {
+            "year": 1977,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "Netflix’s official synopsis explicitly sets the film in 1977.",
+            "source_ids": [
+              "cliff_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Cliff Booth",
+              "relationship": "associated_with"
+            },
+            {
+              "name": "Karen Crosby",
+              "relationship": "associated_with"
+            }
+          ],
+          "categories": [
+            "hangout"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "screen": {
+          "src": "photos/cliff-shakeys-screen.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/3186d4f/2147483647/strip/true/crop/3861x2574+1387+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F69%2F30%2F31c1019c43c6b6321c1b59edafc3%2Fufp25-r7-rec709-2p4gamma-6188x3240-20260831-0616962-r6-1.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+          "alt": "Cliff and Karen at Shakey’s Pizza Parlor.",
+          "width": 1200,
+          "height": 800,
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "note": "Netflix film still published with the location report.",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/cliff-pizza-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.16103174468999%2C33.832585255705%2C-118.15973174469%2C33.833485255705&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.16103174468999%2C33.832585255705%2C-118.15973174469%2C33.833485255705&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "alt": "Aerial photograph of the 4115 Paramount Boulevard, Lakewood, CA 90712 filming site",
+          "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+          "width": 900,
+          "height": 600
+        }
+      }
+    },
+    {
+      "id": 871,
+      "name": "Cliff & Gus Booth’s apartment",
+      "short": "Cliff & Gus Booth’s apartment",
+      "category": "home",
+      "categories": [
+        "home"
+      ],
+      "address": "6201 Marina Pacifica Drive South, Long Beach, CA 90803",
+      "area": "Marina del Rey",
+      "coordinates": null,
+      "productionCoordinates": [
+        -118.116602980586,
+        33.759623991214
+      ],
+      "precision": "unlocated",
+      "placement": {
+        "kind": "unknown",
+        "address": "Marina del Rey · street address unknown",
+        "precision": "unlocated",
+        "reason": "Marina del Rey story setting; Marina Pacifica in Long Beach is only the filming stand-in.",
+        "sourceIds": [
+          "cliff_locations",
+          "cliff_geo_pacifica"
+        ],
+        "viewport": [
+          [
+            -118.466,
+            33.969
+          ],
+          [
+            -118.432,
+            33.992
+          ]
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles County, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Cliff Booth",
+        "Gus Booth"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "release_year": 2026,
+          "medium": "film",
+          "story_role": "Cliff and Gus’s shared apartment",
+          "filming_component": "Marina Pacifica waterfront",
+          "source_ids": [
+            "cliff_locations"
+          ],
+          "story_time": {
+            "year": 1977,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "Netflix’s official synopsis explicitly sets the film in 1977.",
+            "source_ids": [
+              "cliff_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Cliff Booth",
+              "relationship": "resident"
+            },
+            {
+              "name": "Gus Booth",
+              "relationship": "resident"
+            }
+          ],
+          "categories": [
+            "home"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "screen": {
+          "src": "photos/cliff-home-screen.jpg",
+          "imageUrl": "https://ca-times.brightspotcdn.com/dims4/default/7201134/2147483647/strip/true/crop/3861x2574+1525+0/resize/1200x800!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F0e%2Fe3%2Fb248e4314a529386818aeab06b1b%2Fufp25-r2-rec709-2p4gamma-6188x3240-20260818-0179965r2.jpg",
+          "sourceUrl": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+          "credit": "The Further Mis-Adventures of Cliff Booth / Netflix",
+          "alt": "Cliff parks beside the waterfront apartment filming location.",
+          "width": 1200,
+          "height": 800,
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "note": "Netflix film still published with the location report.",
+          "spoiler": false
+        },
+        "place": {
+          "src": "photos/cliff-pacifica-place.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.11725298058599%2C33.759173991214%2C-118.115952980586%2C33.760073991214&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.11725298058599%2C33.759173991214%2C-118.115952980586%2C33.760073991214&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Filming site · aerial",
+          "alt": "Aerial photograph of the 6201 Marina Pacifica Drive South, Long Beach, CA 90803 filming site",
+          "note": "Acquisition date unverified; imagery source checked 29 November 2026.",
+          "width": 900,
+          "height": 600
+        }
+      },
+      "productionSites": [
+        {
+          "label": "Filming complex · exact unit unverified",
+          "component": "Marina Pacifica",
+          "address": "Marina Pacifica waterfront / North Marina Drive, Long Beach, CA 90803",
+          "coordinates": [
+            -118.116602980586,
+            33.759623991214
+          ]
+        }
+      ]
     }
   ],
   "journeys": [
@@ -60782,6 +61482,84 @@
       "title": "Address point: 6000 Santa Monica Boulevard, Los Angeles, CA 90038",
       "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6000+Santa+Monica+Boulevard%2C+Los+Angeles%2C+CA+90038&f=pjson&outFields=%2A&maxLocations=1&sourceCountry=USA",
       "source_type": "Esri World Geocoder: PointAddress, score 100; display point rather than street routing point"
+    },
+    {
+      "id": "cliff_locations",
+      "title": "Cliff Booth: location report and story stand-ins",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/the-further-mis-adventures-of-cliff-booth-filming-locations/",
+      "source_type": "location reporting"
+    },
+    {
+      "id": "cliff_time",
+      "title": "Netflix Tudum: Cliff Booth’s 1977 setting",
+      "url": "https://www.netflix.com/tudum/articles/the-further-mis-adventures-of-cliff-booth-photos-plot",
+      "source_type": "official film synopsis"
+    },
+    {
+      "id": "cliff_newbev_address",
+      "title": "New Beverly Cinema: official history and address",
+      "url": "https://thenewbev.com/about/",
+      "source_type": "official venue"
+    },
+    {
+      "id": "cliff_photos",
+      "title": "Cliff Booth: credited location photographs and Netflix film stills",
+      "url": "https://www.latimes.com/entertainment-arts/movies/list/cliff-booth-los-angeles-locations-tarantino-fincher-brad-pitt",
+      "source_type": "photographic reference"
+    },
+    {
+      "id": "cliff_geo_newbev",
+      "title": "Esri address match: 7165 Beverly Boulevard, Los Angeles, CA 90036",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7165+Beverly+Boulevard%2C+Los+Angeles%2C+CA+90036&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_highland",
+      "title": "Esri address match: 5604 North Figueroa Street, Los Angeles, CA 90042",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5604+North+Figueroa+Street%2C+Los+Angeles%2C+CA+90042&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_gardena",
+      "title": "Esri address match: 14948 Crenshaw Boulevard, Gardena, CA 90249",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=14948+Crenshaw+Boulevard%2C+Gardena%2C+CA+90249&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_lucy",
+      "title": "Esri address match: 5536 Melrose Avenue, Los Angeles, CA 90038",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5536+Melrose+Avenue%2C+Los+Angeles%2C+CA+90038&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_warehouse",
+      "title": "Esri address match: 4499 Admiralty Way, Marina del Rey, CA 90292",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4499+Admiralty+Way%2C+Marina+del+Rey%2C+CA+90292&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_avalon",
+      "title": "Esri address match: 1735 Vine Street, Los Angeles, CA 90028",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1735+Vine+Street%2C+Los+Angeles%2C+CA+90028&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_chili",
+      "title": "Esri address match: 2018 West Burbank Boulevard, Burbank, CA 91506",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2018+West+Burbank+Boulevard%2C+Burbank%2C+CA+91506&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_pizza",
+      "title": "Esri address match: 4115 Paramount Boulevard, Lakewood, CA 90712",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4115+Paramount+Boulevard%2C+Lakewood%2C+CA+90712&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "cliff_geo_pacifica",
+      "title": "Esri address match: 6201 Marina Pacifica Drive South, Long Beach, CA 90803",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6201+Marina+Pacifica+Drive+South%2C+Long+Beach%2C+CA+90803&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
     },
     {
       "id": "story_pins_mulholland_script",

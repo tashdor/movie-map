@@ -1,0 +1,101 @@
+{
+  "newbev": {
+    "query": "7165 Beverly Boulevard, Los Angeles, CA 90036",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7165+Beverly+Boulevard%2C+Los+Angeles%2C+CA+90036&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "7165 Beverly Blvd, Los Angeles, California, 90036",
+    "coordinates": [
+      -118.345740324979,
+      34.076432354784
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "highland": {
+    "query": "5604 North Figueroa Street, Los Angeles, CA 90042",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5604+North+Figueroa+Street%2C+Los+Angeles%2C+CA+90042&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "5604 N Figueroa St, Los Angeles, California, 90042",
+    "coordinates": [
+      -118.193677178674,
+      34.108990600383
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "gardena": {
+    "query": "14948 Crenshaw Boulevard, Gardena, CA 90249",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=14948+Crenshaw+Boulevard%2C+Gardena%2C+CA+90249&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "14948 Crenshaw Blvd, Gardena, California, 90249",
+    "coordinates": [
+      -118.326084594394,
+      33.895982803728
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "lucy": {
+    "query": "5536 Melrose Avenue, Los Angeles, CA 90038",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5536+Melrose+Avenue%2C+Los+Angeles%2C+CA+90038&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "5536 Melrose Ave, Los Angeles, California, 90038",
+    "coordinates": [
+      -118.321036257931,
+      34.083366032729
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "warehouse": {
+    "query": "4499 Admiralty Way, Marina del Rey, CA 90292",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4499+Admiralty+Way%2C+Marina+del+Rey%2C+CA+90292&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "4499 Admiralty Way, Marina Del Rey, California, 90292",
+    "coordinates": [
+      -118.44449691402,
+      33.982962902627
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "avalon": {
+    "query": "1735 Vine Street, Los Angeles, CA 90028",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1735+Vine+Street%2C+Los+Angeles%2C+CA+90028&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "1735 Vine St, Los Angeles, California, 90028",
+    "coordinates": [
+      -118.32696620297,
+      34.102724331479
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "chili": {
+    "query": "2018 West Burbank Boulevard, Burbank, CA 91506",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2018+West+Burbank+Boulevard%2C+Burbank%2C+CA+91506&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "2018 W Burbank Blvd, Burbank, California, 91506",
+    "coordinates": [
+      -118.333650016381,
+      34.180029995823
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "pizza": {
+    "query": "4115 Paramount Boulevard, Lakewood, CA 90712",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=4115+Paramount+Boulevard%2C+Lakewood%2C+CA+90712&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "4115 Paramount Blvd, Lakewood, California, 90712",
+    "coordinates": [
+      -118.16038174469,
+      33.833035255705
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  },
+  "pacifica": {
+    "query": "6201 Marina Pacifica Drive South, Long Beach, CA 90803",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=6201+Marina+Pacifica+Drive+South%2C+Long+Beach%2C+CA+90803&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "matchedAddress": "6201 Marina Pacifica Dr S, Long Beach, California, 90803",
+    "coordinates": [
+      -118.116602980586,
+      33.759623991214
+    ],
+    "precision": "PointAddress",
+    "score": 100
+  }
+}
