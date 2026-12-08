@@ -108,6 +108,10 @@ export function filmingSiteMapsUrl(place,site=null){
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
 }
 
+export function addressReferenceLabel(scope){
+  return scope==='story-address'?'Property at story address':'Filming site';
+}
+
 export function displayEntries(places,filters={}){
   const {category='all',time={all:true},film='',laOnly=false}=filters;
   const wanted=selectedTypes(category);

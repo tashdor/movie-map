@@ -1055,6 +1055,11 @@
       "placeId": 512,
       "url": "https://www.zillow.com/homedetails/27528-Weeping-Willow-Dr-Valencia-CA-91354/63088053_zpid/",
       "reason": "Duplicate Zillow pages for the same parcel publish substantially different Zestimates; no single value is selected."
+    },
+    {
+      "placeId": 872,
+      "url": "https://www.zillow.com/b/539-n-sycamore-ave-los-angeles-ca-5YKB4R/",
+      "reason": "No verified building-level value or current rent snapshot acquired. Individual units are not identified as Lenny’s apartment; no arbitrary unit price is substituted for this story-address reference."
     }
   ]
 }

@@ -118,7 +118,8 @@ test('every home candidate has a verified Zillow page or an explicit no-link res
     const place=data.places.find(p=>p.id===link.id),url=new URL(link.url);
     assert.equal(url.protocol,'https:');assert.equal(url.hostname,'www.zillow.com');
     assert.ok(!url.pathname.includes('search'));assert.match(link.address,/\d/);
-    assert.equal(link.scope,'filming-site');assert.ok(link.sourceUrl&&link.verifiedOn);
+    assert.ok(['filming-site','story-address'].includes(link.scope));assert.ok(link.sourceUrl&&link.verifiedOn);
+    if(link.scope==='story-address')assert.equal(place.addressScope,'story-address');
     assert.ok(place.propertyLinks.some(p=>p.url===link.url&&p.address===link.address));
   }
   for(const result of propertyCatalogs.flatMap(c=>c.audit)){

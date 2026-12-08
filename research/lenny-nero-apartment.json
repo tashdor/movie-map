@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "researched_on": "2026-12-07",
+  "places": [
+    {
+      "id": 872,
+      "name": "Lenny Nero’s apartment",
+      "short": "Lenny Nero’s apartment",
+      "category": "home",
+      "categories": [
+        "home"
+      ],
+      "address": "539 N Sycamore Ave, Los Angeles, CA 90036",
+      "addressScope": "story-address",
+      "area": "Fairfax / Mid-Wilshire",
+      "coordinates": [
+        -118.343353997145,
+        34.081443014593
+      ],
+      "mapsQuery": "539 N Sycamore Ave, Los Angeles, CA 90036",
+      "precision": "PointAddress",
+      "placement": {
+        "kind": "canonical-address",
+        "address": "539 N Sycamore Ave, Los Angeles, CA 90027",
+        "precision": "PointAddress",
+        "reason": "The driver’s license in the released film gives 539 N Sycamore Ave, Los Angeles, CA 90027, transcribed by the user. The street address anchors the pin; 90027 is retained as story text. The real property’s postal ZIP is 90036. Use of this building as a filming site has not been established.",
+        "sourceIds": [
+          "sd_nero_license",
+          "sd_nero_geocode",
+          "sd_nero_property"
+        ]
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Lenny Nero"
+      ],
+      "featured": false,
+      "appearances": [
+        {
+          "title": "Strange Days",
+          "release_year": 1995,
+          "medium": "film",
+          "story_role": "Lenny’s apartment",
+          "filming_component": "Apartment scenes; production address unverified",
+          "source_ids": [
+            "sd_nero_license",
+            "ps_strange_script",
+            "ps_strange_transcript"
+          ],
+          "story_time": {
+            "year": 1999,
+            "month": 12,
+            "precision": "month",
+            "certainty": "explicit",
+            "basis": "The released film takes place on 30–31 December 1999.",
+            "source_ids": [
+              "ps_strange_transcript",
+              "ps_strange_script"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Lenny Nero",
+              "relationship": "resident"
+            }
+          ],
+          "categories": [
+            "home"
+          ]
+        }
+      ],
+      "notes": "",
+      "deaths": [],
+      "media": {
+        "screen": {
+          "src": "photos/nero-apartment-screen.jpg",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0i3UaSQWQK66yq6UjVRPUIJWkAjmd3dC5G9B4eNkCS2y-nTF5LhOZ7F6rQz9zuP7Ojetea6U1hXzgDht56Z3P2_puOUif4LzM2X6fr99cQIGSszxnJHzQTLWO-6JxZkB872omF21Q2nTB-YPPajIVR_VIV1jK26aUXHp7iv7n3lAg6wDVvTPdmH8/s1600/screencapsmovie.com_strange_days_(25).jpg",
+          "sourceUrl": "https://www.screencapsmovie.com/2024/05/strange-days.html",
+          "title": "Strange Days",
+          "credit": "Strange Days / Lightstorm Entertainment / 20th Century Fox; ScreencapsMovie",
+          "alt": "Lenny in his apartment kitchen.",
+          "note": "Apartment-interior film frame; not evidence that the real Sycamore property was used for filming.",
+          "spoiler": false,
+          "width": 1200,
+          "height": 511
+        },
+        "place": {
+          "src": "photos/nero-apartment-address.jpg",
+          "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.343903997145%2C34.081043014593%2C-118.342803997145%2C34.081843014593&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.343903997145%2C34.081043014593%2C-118.342803997145%2C34.081843014593&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+          "credit": "Esri World Imagery / source imagery providers",
+          "caption": "Property at story address · aerial",
+          "alt": "Aerial view of the property at 539 North Sycamore Avenue.",
+          "note": "Real-address reference, not a verified filming site. Acquisition date unverified; source checked 7 December 2026.",
+          "width": 900,
+          "height": 600
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "sd_nero_license",
+      "title": "Strange Days: Lenny Nero’s driver’s-license address",
+      "url": "https://www.imdb.com/title/tt0114558/",
+      "source_type": "released-film prop (user transcription)"
+    },
+    {
+      "id": "sd_nero_geocode",
+      "title": "Esri: 539 North Sycamore Avenue street-address match",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=539+North+Sycamore+Avenue%2C+Los+Angeles%2C+CA+90036&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "source_type": "address geocoder"
+    },
+    {
+      "id": "sd_nero_property",
+      "title": "Zillow: property at 539 North Sycamore Avenue, 90036",
+      "url": "https://www.zillow.com/b/539-n-sycamore-ave-los-angeles-ca-5YKB4R/",
+      "source_type": "real-property address reference"
+    }
+  ],
+  "evidence": {
+    "canonicalAddress": "539 N Sycamore Ave, Los Angeles, CA 90027",
+    "origin": "User’s observation of Lenny’s driver’s license in the released film, supplied 7 December 2026. The insert has not been independently transcribed from an acquired frame.",
+    "physicalAddress": "539 N Sycamore Ave, Los Angeles, CA 90036",
+    "geocode": {
+      "query": "539 North Sycamore Avenue, Los Angeles, CA 90036",
+      "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=539+North+Sycamore+Avenue%2C+Los+Angeles%2C+CA+90036&f=json&outFields=Match_addr%2CAddr_type&maxLocations=1",
+      "matchedAddress": "539 N Sycamore Ave, Los Angeles, California, 90036",
+      "coordinates": [
+        -118.343353997145,
+        34.081443014593
+      ],
+      "precision": "PointAddress",
+      "score": 100
+    },
+    "filmingLocationStatus": "Unverified; no production coordinates, filming-site property claim or inferred apartment unit.",
+    "licenseImageStatus": "The address-bearing license insert has not been acquired. The card uses an ordinary apartment-interior frame."
+  }
+}

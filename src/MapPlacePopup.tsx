@@ -6,7 +6,7 @@ import Pictures from './Pictures';
 import {RedactedText} from './RedactedText';
 import {filmColor} from './colors';
 import {filmTitle,imdbUrl} from './films.mjs';
-import {filmingSiteMapsUrl,peopleForEntry,storySettingLabel,timeLabel} from './logic.mjs';
+import {filmingSiteMapsUrl,addressReferenceLabel,peopleForEntry,storySettingLabel,timeLabel} from './logic.mjs';
 import {accessibleText,isRedacted} from './spoilers.mjs';
 import {mapCardPosition} from './map-card-position.mjs';
 import type {Photo,Place} from './types';
@@ -43,9 +43,9 @@ export default function MapPlacePopup({map,place,onClose,onFilm,onPerson,onPhoto
     <header><h2><RedactedText text={place.name}/></h2><button className="map-place-close" onClick={onClose} aria-label="Close map location card"><X size={18}/></button></header>
     {place.storySetting?.canonicalLA===false&&<div className="story-setting">{storySettingLabel(place.storySetting,true)}</div>}
     <div className="map-place-address"><RedactedText text={place.placement?.address||place.area}/></div>
-    <Pictures media={place.media} name={place.name} onOpen={onPhoto}/>
+    <Pictures media={place.media} addressScope={place.addressScope} name={place.name} onOpen={onPhoto}/>
     <div className="map-place-appearances">{place.appearances.map((appearance,index)=><div key={index}><small><RedactedText text={timeLabel(appearance)}/>{titles.length>1&&<> · {filmTitle(appearance.title)}</>}</small><RedactedText text={appearance.story_role}/></div>)}</div>
     {!!people.length&&<div className="map-place-people">{people.map((name:string)=><button key={name} onClick={()=>onPerson(name)}>{name}</button>)}</div>}
-    <div className="map-place-links">{(place.productionSites?.length?place.productionSites:[null]).map((site,index)=><div key={index}>{(site||place.address!==place.placement?.address)&&<><small>{site?.label||'Filming site'}</small><span><RedactedText text={site?.address||place.address}/></span></>}<a href={filmingSiteMapsUrl(place,site)} target="_blank" rel="noreferrer" aria-label={site?.component?`Google Maps: ${accessibleText(site.component)}`:'Google Maps'}>Google Maps<ExternalLink size={11}/></a></div>)}</div>
+    <div className="map-place-links">{(place.productionSites?.length?place.productionSites:[null]).map((site,index)=><div key={index}>{(site||place.address!==place.placement?.address)&&<><small>{site?.label||addressReferenceLabel(place.addressScope)}</small><span><RedactedText text={site?.address||place.address}/></span></>}<a href={filmingSiteMapsUrl(place,site)} target="_blank" rel="noreferrer" aria-label={site?.component?`Google Maps: ${accessibleText(site.component)}`:'Google Maps'}>Google Maps<ExternalLink size={11}/></a></div>)}</div>
   </section>,host);
 }

@@ -435,6 +435,15 @@
       "scope": "filming-site",
       "sourceUrl": "https://www.zillow.com/homedetails/800-S-Plymouth-Blvd-Los-Angeles-CA-90005/135529969_zpid/",
       "verifiedOn": "2026-11-22"
+    },
+    {
+      "id": 872,
+      "address": "539 N Sycamore Ave, Los Angeles, CA 90036",
+      "url": "https://www.zillow.com/b/539-n-sycamore-ave-los-angeles-ca-5YKB4R/",
+      "scope": "story-address",
+      "sourceUrl": "https://www.zillow.com/b/539-n-sycamore-ave-los-angeles-ca-5YKB4R/",
+      "verifiedOn": "2026-12-07",
+      "note": "Building-level reference at the canonical street address. No filming use or exact apartment unit is asserted."
     }
   ],
   "audit": [

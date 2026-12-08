@@ -11244,5 +11244,30 @@
       "width": 900,
       "height": 600
     }
+  },
+  "872": {
+    "screen": {
+      "src": "photos/nero-apartment-screen.jpg",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0i3UaSQWQK66yq6UjVRPUIJWkAjmd3dC5G9B4eNkCS2y-nTF5LhOZ7F6rQz9zuP7Ojetea6U1hXzgDht56Z3P2_puOUif4LzM2X6fr99cQIGSszxnJHzQTLWO-6JxZkB872omF21Q2nTB-YPPajIVR_VIV1jK26aUXHp7iv7n3lAg6wDVvTPdmH8/s1600/screencapsmovie.com_strange_days_(25).jpg",
+      "sourceUrl": "https://www.screencapsmovie.com/2024/05/strange-days.html",
+      "title": "Strange Days",
+      "credit": "Strange Days / Lightstorm Entertainment / 20th Century Fox; ScreencapsMovie",
+      "alt": "Lenny in his apartment kitchen.",
+      "note": "Apartment-interior film frame; not evidence that the real Sycamore property was used for filming.",
+      "spoiler": false,
+      "width": 1200,
+      "height": 511
+    },
+    "place": {
+      "src": "photos/nero-apartment-address.jpg",
+      "imageUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.343903997145%2C34.081043014593%2C-118.342803997145%2C34.081843014593&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "sourceUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-118.343903997145%2C34.081043014593%2C-118.342803997145%2C34.081843014593&bboxSR=4326&imageSR=3857&size=900%2C600&format=jpg&f=image",
+      "credit": "Esri World Imagery / source imagery providers",
+      "caption": "Property at story address · aerial",
+      "alt": "Aerial view of the property at 539 North Sycamore Avenue.",
+      "note": "Real-address reference, not a verified filming site. Acquisition date unverified; source checked 7 December 2026.",
+      "width": 900,
+      "height": 600
+    }
   }
 }
