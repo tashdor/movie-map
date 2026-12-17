@@ -11269,5 +11269,31 @@
       "width": 900,
       "height": 600
     }
+  },
+  "873": {
+    "screen": {
+      "src": "photos/t2-nightmare-screen.jpg",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6gZvP2PcBEQ6mIVgdgRzwNoGhd9DKNIVD9ukuBBB48Smjvz_RKXDDc56EhSFQzy6oYX-tCLmQh5TUfEFhZU9R307ZXM7UrgmQyDekpXNfp1X0NdZgM3IyB7VFhgVfxHlpdnecqYUIe6yBSbB2XwL9VK-Lhw2HyUZRGsqwY-gcA260oNMsFR6pFc4V/s870/Terminator24.png",
+      "sourceUrl": "https://www.thennowmovielocations.com/2023/01/terminator-2-judgment-day.html",
+      "credit": "Terminator 2: Judgment Day / Carolco / TriStar; Then & Now Movie Locations",
+      "title": "Terminator 2: Judgment Day",
+      "alt": "Sarah approaches the playground in her nightmare, with downtown Los Angeles behind it.",
+      "note": "Film portion extracted from the published before-and-after comparison. The image precedes the destructive part of the vision.",
+      "spoiler": false,
+      "width": 870,
+      "height": 401
+    },
+    "place": {
+      "src": "photos/t2-nightmare-place.jpg",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6gZvP2PcBEQ6mIVgdgRzwNoGhd9DKNIVD9ukuBBB48Smjvz_RKXDDc56EhSFQzy6oYX-tCLmQh5TUfEFhZU9R307ZXM7UrgmQyDekpXNfp1X0NdZgM3IyB7VFhgVfxHlpdnecqYUIe6yBSbB2XwL9VK-Lhw2HyUZRGsqwY-gcA260oNMsFR6pFc4V/s870/Terminator24.png",
+      "sourceUrl": "https://www.thennowmovielocations.com/2023/01/terminator-2-judgment-day.html",
+      "credit": "Then & Now Movie Locations",
+      "caption": "Buena Vista Hill",
+      "date": "2022",
+      "alt": "Buena Vista Hill lookout in Elysian Park after the temporary playground set was removed.",
+      "note": "Comparison-photo portion extracted from the published pair; the source labels the visit 2022.",
+      "width": 870,
+      "height": 403
+    }
   }
 }

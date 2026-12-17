@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "researched_on": "2026-12-17",
+  "places": [
+    {
+      "id": 873,
+      "name": "Sarah’s nightmare · Elysian Park",
+      "short": "Sarah’s nightmare · Elysian Park",
+      "category": "event",
+      "categories": [
+        "event"
+      ],
+      "address": "Buena Vista Hill, Park Road, Elysian Park, Los Angeles, CA 90012",
+      "area": "Elysian Park",
+      "coordinates": [
+        -118.23983333333334,
+        34.08244444444445
+      ],
+      "productionCoordinates": [
+        -118.23983333333334,
+        34.08244444444445
+      ],
+      "precision": "documented-scene-area",
+      "placement": {
+        "kind": "screen",
+        "address": "Buena Vista Hill, Park Road, Elysian Park, Los Angeles, CA 90012",
+        "precision": "documented-scene-area",
+        "sourceIds": [
+          "t2_nightmare_locationland",
+          "t2_nightmare_match",
+          "t2_nightmare_gps"
+        ],
+        "reason": "Buena Vista Hill beside the Park Road cul-de-sac. The playground and fence were temporary film construction and have been removed; the site is now a lookout. The point is a documented scene area, not a surveyed playground footprint."
+      },
+      "storySetting": {
+        "name": "Los Angeles, California",
+        "canonicalLA": true
+      },
+      "people": [
+        "Sarah Connor"
+      ],
+      "featured": false,
+      "notes": "",
+      "appearances": [
+        {
+          "title": "Terminator 2: Judgment Day",
+          "release_year": 1991,
+          "medium": "film",
+          "story_role": "Sarah dreams of the playground overlooking downtown.",
+          "filming_component": "Temporary playground and chain-link fence on Buena Vista Hill",
+          "source_ids": [
+            "t2_nightmare_locationland",
+            "t2_nightmare_match",
+            "t2_nightmare_gps"
+          ],
+          "story_time": {
+            "year": 1995,
+            "precision": "year",
+            "certainty": "explicit",
+            "basis": "The nightmare occurs within the film’s 1995 story. The date identifies Sarah’s experience of the vision, not a realized future disaster.",
+            "source_ids": [
+              "t2_afi_time"
+            ]
+          },
+          "characters": [
+            {
+              "name": "Sarah Connor",
+              "relationship": "dreamer"
+            }
+          ],
+          "categories": [
+            "event"
+          ]
+        }
+      ],
+      "deaths": [],
+      "media": {
+        "screen": {
+          "src": "photos/t2-nightmare-screen.jpg",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6gZvP2PcBEQ6mIVgdgRzwNoGhd9DKNIVD9ukuBBB48Smjvz_RKXDDc56EhSFQzy6oYX-tCLmQh5TUfEFhZU9R307ZXM7UrgmQyDekpXNfp1X0NdZgM3IyB7VFhgVfxHlpdnecqYUIe6yBSbB2XwL9VK-Lhw2HyUZRGsqwY-gcA260oNMsFR6pFc4V/s870/Terminator24.png",
+          "sourceUrl": "https://www.thennowmovielocations.com/2023/01/terminator-2-judgment-day.html",
+          "credit": "Terminator 2: Judgment Day / Carolco / TriStar; Then & Now Movie Locations",
+          "title": "Terminator 2: Judgment Day",
+          "alt": "Sarah approaches the playground in her nightmare, with downtown Los Angeles behind it.",
+          "note": "Film portion extracted from the published before-and-after comparison. The image precedes the destructive part of the vision.",
+          "spoiler": false,
+          "width": 870,
+          "height": 401
+        },
+        "place": {
+          "src": "photos/t2-nightmare-place.jpg",
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6gZvP2PcBEQ6mIVgdgRzwNoGhd9DKNIVD9ukuBBB48Smjvz_RKXDDc56EhSFQzy6oYX-tCLmQh5TUfEFhZU9R307ZXM7UrgmQyDekpXNfp1X0NdZgM3IyB7VFhgVfxHlpdnecqYUIe6yBSbB2XwL9VK-Lhw2HyUZRGsqwY-gcA260oNMsFR6pFc4V/s870/Terminator24.png",
+          "sourceUrl": "https://www.thennowmovielocations.com/2023/01/terminator-2-judgment-day.html",
+          "credit": "Then & Now Movie Locations",
+          "caption": "Buena Vista Hill",
+          "date": "2022",
+          "alt": "Buena Vista Hill lookout in Elysian Park after the temporary playground set was removed.",
+          "note": "Comparison-photo portion extracted from the published pair; the source labels the visit 2022.",
+          "width": 870,
+          "height": 403
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "t2_nightmare_locationland",
+      "title": "Discover Los Angeles / Locationland: Buena Vista Hill playground set",
+      "url": "https://www.discoverlosangeles.com/visit/pbs-locationland-las-top-10-for-set-jetters",
+      "source_type": "official destination report with production location-manager recollections"
+    },
+    {
+      "id": "t2_nightmare_match",
+      "title": "Then & Now: T2 Elysian Park scene comparison",
+      "url": "https://www.thennowmovielocations.com/2023/01/terminator-2-judgment-day.html",
+      "source_type": "photographic scene comparison"
+    },
+    {
+      "id": "t2_nightmare_gps",
+      "title": "Film Oblivion: Elysian Park scene-area coordinates",
+      "url": "https://filmoblivion.com/2017/07/21/terminator-2-judgment-day/",
+      "source_type": "photographed location with published GPS coordinates"
+    }
+  ],
+  "evidence": {
+    "publishedGPS": "34°04′56.8″N, 118°14′23.4″W",
+    "coordinateSource": "https://filmoblivion.com/2017/07/21/terminator-2-judgment-day/",
+    "physicalLocation": "Buena Vista Hill, Park Road cul-de-sac, near Elysian Fields. The 1842 Academy Drive access address in the destination guide is not used as the scene pin.",
+    "sceneType": "Sarah’s nightmare / vision",
+    "timeline": "1995, when Sarah experiences the vision; not the film’s 1991 release year or the projected future Judgment Day.",
+    "fatalities": "No actual deaths are added. Imagined casualties do not contribute to the deaths layer or danger heatmap.",
+    "excluded": "The alternate future playground ending, filmed at the Los Angeles County Arboretum as Washington, D.C., is a different scene and is not represented by this entry.",
+    "mediaExtraction": {
+      "sourceImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6gZvP2PcBEQ6mIVgdgRzwNoGhd9DKNIVD9ukuBBB48Smjvz_RKXDDc56EhSFQzy6oYX-tCLmQh5TUfEFhZU9R307ZXM7UrgmQyDekpXNfp1X0NdZgM3IyB7VFhgVfxHlpdnecqYUIe6yBSbB2XwL9VK-Lhw2HyUZRGsqwY-gcA260oNMsFR6pFc4V/s870/Terminator24.png",
+      "screenCrop": [
+        0,
+        0,
+        870,
+        401
+      ],
+      "siteCrop": [
+        0,
+        401,
+        870,
+        804
+      ],
+      "spoilerReview": "The selected film frame shows the intact playground before the destruction; the location name, Sarah and the paired site photograph remain readable."
+    }
+  }
+}
